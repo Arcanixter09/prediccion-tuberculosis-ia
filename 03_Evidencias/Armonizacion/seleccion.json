@@ -1,0 +1,412 @@
+[
+  {
+    "archivo": "Kharitodestudy.zip",
+    "estudio": "Kharitode",
+    "md5": "98c7951b513ebc2d578add6e5971d6fe",
+    "miembro": "Kharitodestudy.csv",
+    "pasos": [
+      {
+        "criterio": "Registros depositados",
+        "estado": "origen",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Xpert con etiqueta interpretable en el extracto",
+        "estado": "verificable",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Grupo etario admitido de 15+",
+        "estado": "parcial: K no distingue 15 exactos",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Consentimiento y asentimiento según corresponda",
+        "estado": "verificable por indicadores",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Consulta con prueba reciente",
+        "estado": "verificable por indicador",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Al menos una de cinco casillas de síntomas",
+        "estado": "escenario alternativo",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1429,
+          "positivo": 714,
+          "negativo": 715,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 205,
+          "positivo": 51,
+          "negativo": 154,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Al menos un síntoma clásico marcado",
+        "estado": "aproximación a n_tbsymp > 0",
+        "antes": {
+          "total": 1634,
+          "positivo": 765,
+          "negativo": 869,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1407,
+          "positivo": 702,
+          "negativo": 705,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 227,
+          "positivo": 63,
+          "negativo": 164,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Bloque de síntomas sin marca de ausencia",
+        "estado": "regla conservadora del proyecto",
+        "antes": {
+          "total": 1407,
+          "positivo": 702,
+          "negativo": 705,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 1405,
+          "positivo": 701,
+          "negativo": 704,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 2,
+          "positivo": 1,
+          "negativo": 1,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Sede, fecha individual y controles emparejados",
+        "estado": "campos ausentes",
+        "antes": {
+          "total": 1405,
+          "positivo": 701,
+          "negativo": 704,
+          "sin_clase": 0
+        },
+        "despues": null,
+        "excluidos": null
+      },
+      {
+        "criterio": "Excluir negativos tratados por el episodio índice",
+        "estado": "campo ausente",
+        "antes": {
+          "total": 1405,
+          "positivo": 701,
+          "negativo": 704,
+          "sin_clase": 0
+        },
+        "despues": null,
+        "excluidos": null
+      }
+    ],
+    "publicado": {
+      "total": 1387,
+      "positivo": 701,
+      "negativo": 686
+    },
+    "candidato": {
+      "total": 1405,
+      "positivo": 701,
+      "negativo": 704,
+      "sin_clase": 0
+    },
+    "diferencia_candidato_menos_publicado": {
+      "total": 18,
+      "positivo": 0,
+      "negativo": 18
+    },
+    "duplicados_exactos_excedentes_en_original": 12,
+    "duplicados_exactos_excedentes_en_candidato": 8
+  },
+  {
+    "archivo": "STOMPstudy.zip",
+    "estudio": "STOMP-TB",
+    "md5": "8fcdbbd3e1bb9774546061fe6c868cc6",
+    "miembro": "STOMPstudy.csv",
+    "pasos": [
+      {
+        "criterio": "Registros depositados",
+        "estado": "origen",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Xpert con etiqueta interpretable en el extracto",
+        "estado": "verificable",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Grupo etario admitido de 15+",
+        "estado": "verificable por bandas",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 0,
+          "positivo": 0,
+          "negativo": 0,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Campos Xpert sin prefijo com_",
+        "estado": "subgrupo descriptivo, no filtro",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 282,
+          "positivo": 72,
+          "negativo": 210,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 105,
+          "positivo": 34,
+          "negativo": 71,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Campos Xpert con prefijo com_",
+        "estado": "subgrupo descriptivo, no filtro",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": {
+          "total": 105,
+          "positivo": 34,
+          "negativo": 71,
+          "sin_clase": 0
+        },
+        "excluidos": {
+          "total": 282,
+          "positivo": 72,
+          "negativo": 210,
+          "sin_clase": 0
+        }
+      },
+      {
+        "criterio": "Criterios de fase, método de captación y tipo de control del R",
+        "estado": "campos ausentes",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": null,
+        "excluidos": null
+      },
+      {
+        "criterio": "Participante con datos faltantes excluido según Métodos",
+        "estado": "participante y regla exacta sin identificar",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": null,
+        "excluidos": null
+      },
+      {
+        "criterio": "Sede, fecha individual y controles emparejados",
+        "estado": "campos ausentes",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": null,
+        "excluidos": null
+      },
+      {
+        "criterio": "Excluir negativos tratados por el episodio índice",
+        "estado": "campo ausente",
+        "antes": {
+          "total": 387,
+          "positivo": 106,
+          "negativo": 281,
+          "sin_clase": 0
+        },
+        "despues": null,
+        "excluidos": null
+      }
+    ],
+    "publicado": {
+      "total": 387,
+      "positivo": 106,
+      "negativo": 281
+    },
+    "candidato": {
+      "total": 387,
+      "positivo": 106,
+      "negativo": 281,
+      "sin_clase": 0
+    },
+    "diferencia_candidato_menos_publicado": {
+      "total": 0,
+      "positivo": 0,
+      "negativo": 0
+    },
+    "duplicados_exactos_excedentes_en_original": 4,
+    "duplicados_exactos_excedentes_en_candidato": 4
+  }
+]

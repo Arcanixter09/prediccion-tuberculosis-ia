@@ -1,0 +1,298 @@
+{
+  "ejecutado_utc": "2026-11-19T17:29:17+00:00",
+  "versiones": {
+    "python": "3.14.6",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "threadpoolctl": "3.7.0",
+    "cloudpickle": "3.1.3"
+  },
+  "umbral": 0.5,
+  "modelo_principal": "logistica",
+  "comparador": "arbol",
+  "cohorte": {
+    "fuente": {
+      "archivo": "STOMPstudy.zip",
+      "estudio": "STOMP-TB",
+      "md5": "8fcdbbd3e1bb9774546061fe6c868cc6",
+      "miembro": "STOMPstudy.csv",
+      "doi": "10.7281/T1/W2AG3A",
+      "version": "1.1",
+      "periodo": "mayo de 2018 a diciembre de 2019"
+    },
+    "registros": {
+      "total": 387,
+      "positivo": 106,
+      "negativo": 281,
+      "sin_clase": 0
+    },
+    "campos_xpert_sin_com": {
+      "total": 282,
+      "positivo": 72,
+      "negativo": 210,
+      "sin_clase": 0
+    },
+    "campos_xpert_con_com": {
+      "total": 105,
+      "positivo": 34,
+      "negativo": 71,
+      "sin_clase": 0
+    },
+    "duplicados_exactos_excedentes": 4,
+    "columnas_fuente": {
+      "grupo_edad": [
+        "age_group"
+      ],
+      "sexo_femenino": [
+        "sex_female"
+      ],
+      "diabetes_declarada": [
+        "medical_conditions___3",
+        "medical_conditions___8"
+      ]
+    },
+    "columnas_modelo": [
+      "grupo_edad",
+      "sexo_femenino",
+      "diabetes_declarada"
+    ],
+    "etiqueta_separada": "xpert_positivo",
+    "faltantes": {
+      "grupo_edad": 0,
+      "sexo_femenino": 0,
+      "diabetes_declarada": 0
+    },
+    "diabetes_declarada_positiva": 4
+  },
+  "prueba_interna_n": {
+    "total": 281,
+    "positivo": 140,
+    "negativo": 141,
+    "sin_clase": 0
+  },
+  "bootstrap": {
+    "replicas": 5000,
+    "semilla": 20261119,
+    "metodo": "Percentiles 2,5 y 97,5. Filas con reemplazo dentro de cada clase. Réplicas comunes a los modelos.",
+    "limite": "Condicional a la fracción muestral y a V1 fijo. Sin claves de paciente, centro o emparejamiento."
+  },
+  "solamente_inferencia": true,
+  "sha256_v1_antes": {
+    "01_Software/entrenar_kharitode.py": "670212ae5b7837e63594040c6c27f330b462afa1e445c98bbf854fe55425eda5",
+    "01_Software/armonizar.py": "714074ce40c28a03a07b0837de27c3f4b2dda666dfbf1fe5fb5deb89b157da1a",
+    "01_Software/eda.py": "43ced96a2b45f216cebf7a3087de0dbc82fd759c2247f1ac000707b2365b3a41",
+    "01_Software/eda_estudios.py": "cdefdc210050004345578a455abe81a8d2c319b8a8eaaa648871a1990d43a908",
+    "01_Software/requirements.txt": "f65655aab4be8cd311b56b98dfb0cdffffe295573631b1389be2cd60c6373ebf",
+    "01_Software/modelos/evaluacion_interna/logistica.joblib": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36",
+    "01_Software/modelos/evaluacion_interna/arbol.joblib": "ce33b03dcde5d02a5e65c078f264fcdb3f4722c66ae00c0ab84a1fd5e6c714ff",
+    "03_Evidencias/Evaluacion_Interna/resultados.json": "f28c23dd0f59a874dfdd0d38da0e902faf9ee0ce084997641479c965f8486f87",
+    "03_Evidencias/Evaluacion_Interna/tablas.md": "01224072f7fe1e10b49939df3330ec0d0ed62845e5f814f5549d1b82e5135b6f",
+    "03_Evidencias/Evaluacion_Interna/figura-1-roc.png": "6c93e05addb973df1323427f74c0d9a8cc576562d827c87b7cc2e9867530433b",
+    "03_Evidencias/Evaluacion_Interna/figura-2-pr.png": "f4cc6fad56638c404e8d8a091e55d519bb399855525fcac3463b9cb89518ebc3",
+    "03_Evidencias/Evaluacion_Interna/figura-3-matrices.png": "72be2aba59e6d024fe9baeaf3871d2104dc646e239e7a95eec4c64e298d45eb2"
+  },
+  "sha256_v1_despues": {
+    "01_Software/entrenar_kharitode.py": "670212ae5b7837e63594040c6c27f330b462afa1e445c98bbf854fe55425eda5",
+    "01_Software/armonizar.py": "714074ce40c28a03a07b0837de27c3f4b2dda666dfbf1fe5fb5deb89b157da1a",
+    "01_Software/eda.py": "43ced96a2b45f216cebf7a3087de0dbc82fd759c2247f1ac000707b2365b3a41",
+    "01_Software/eda_estudios.py": "cdefdc210050004345578a455abe81a8d2c319b8a8eaaa648871a1990d43a908",
+    "01_Software/requirements.txt": "f65655aab4be8cd311b56b98dfb0cdffffe295573631b1389be2cd60c6373ebf",
+    "01_Software/modelos/evaluacion_interna/logistica.joblib": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36",
+    "01_Software/modelos/evaluacion_interna/arbol.joblib": "ce33b03dcde5d02a5e65c078f264fcdb3f4722c66ae00c0ab84a1fd5e6c714ff",
+    "03_Evidencias/Evaluacion_Interna/resultados.json": "f28c23dd0f59a874dfdd0d38da0e902faf9ee0ce084997641479c965f8486f87",
+    "03_Evidencias/Evaluacion_Interna/tablas.md": "01224072f7fe1e10b49939df3330ec0d0ed62845e5f814f5549d1b82e5135b6f",
+    "03_Evidencias/Evaluacion_Interna/figura-1-roc.png": "6c93e05addb973df1323427f74c0d9a8cc576562d827c87b7cc2e9867530433b",
+    "03_Evidencias/Evaluacion_Interna/figura-2-pr.png": "f4cc6fad56638c404e8d8a091e55d519bb399855525fcac3463b9cb89518ebc3",
+    "03_Evidencias/Evaluacion_Interna/figura-3-matrices.png": "72be2aba59e6d024fe9baeaf3871d2104dc646e239e7a95eec4c64e298d45eb2"
+  },
+  "modelos": {
+    "logistica": {
+      "interna": {
+        "accuracy": 0.6548042704626335,
+        "sensibilidad": 0.6642857142857143,
+        "especificidad": 0.6453900709219859,
+        "precision": 0.6503496503496503,
+        "f1": 0.657243816254417,
+        "roc_auc": 0.6842705167173252,
+        "pr_auc": 0.6290872520851148,
+        "confusion": {
+          "VN": 91,
+          "FP": 50,
+          "FN": 47,
+          "VP": 93
+        }
+      },
+      "externa": {
+        "accuracy": 0.5348837209302325,
+        "sensibilidad": 0.7830188679245284,
+        "especificidad": 0.4412811387900356,
+        "precision": 0.3458333333333333,
+        "f1": 0.4797687861271676,
+        "roc_auc": 0.6501880077888941,
+        "pr_auc": 0.4557224076435024,
+        "confusion": {
+          "VN": 124,
+          "FP": 157,
+          "FN": 23,
+          "VP": 83
+        }
+      },
+      "bootstrap": {
+        "accuracy": {
+          "ic95": [
+            0.4883720930232558,
+            0.5813953488372093
+          ],
+          "replicas_validas": 5000
+        },
+        "sensibilidad": {
+          "ic95": [
+            0.6981132075471698,
+            0.8584905660377359
+          ],
+          "replicas_validas": 5000
+        },
+        "especificidad": {
+          "ic95": [
+            0.38434163701067614,
+            0.498220640569395
+          ],
+          "replicas_validas": 5000
+        },
+        "precision": {
+          "ic95": [
+            0.3132530120481928,
+            0.37778455284552837
+          ],
+          "replicas_validas": 5000
+        },
+        "f1": {
+          "ic95": [
+            0.43502210759027266,
+            0.5214899713467048
+          ],
+          "replicas_validas": 5000
+        },
+        "roc_auc": {
+          "ic95": [
+            0.585652235949775,
+            0.7096295239374202
+          ],
+          "replicas_validas": 5000
+        },
+        "pr_auc": {
+          "ic95": [
+            0.3887775289949514,
+            0.5221514767607033
+          ],
+          "replicas_validas": 5000
+        }
+      },
+      "diferencia_pp": {
+        "accuracy": -11.992054953240094,
+        "sensibilidad": 11.87331536388141,
+        "especificidad": -20.410893213195024,
+        "precision": -30.451631701631698,
+        "f1": -17.747503012724934,
+        "roc_auc": -3.408250892843112,
+        "pr_auc": -17.336484444161243
+      }
+    },
+    "arbol": {
+      "interna": {
+        "accuracy": 0.6619217081850534,
+        "sensibilidad": 0.6,
+        "especificidad": 0.723404255319149,
+        "precision": 0.6829268292682927,
+        "f1": 0.6387832699619772,
+        "roc_auc": 0.6893110435663627,
+        "pr_auc": 0.6258898886260382,
+        "confusion": {
+          "VN": 102,
+          "FP": 39,
+          "FN": 56,
+          "VP": 84
+        }
+      },
+      "externa": {
+        "accuracy": 0.5917312661498708,
+        "sensibilidad": 0.7075471698113207,
+        "especificidad": 0.5480427046263345,
+        "precision": 0.3712871287128713,
+        "f1": 0.487012987012987,
+        "roc_auc": 0.6461760558651715,
+        "pr_auc": 0.4535511916091753,
+        "confusion": {
+          "VN": 154,
+          "FP": 127,
+          "FN": 31,
+          "VP": 75
+        }
+      },
+      "bootstrap": {
+        "accuracy": {
+          "ic95": [
+            0.5426356589147286,
+            0.6382428940568475
+          ],
+          "replicas_validas": 5000
+        },
+        "sensibilidad": {
+          "ic95": [
+            0.6132075471698113,
+            0.7924528301886793
+          ],
+          "replicas_validas": 5000
+        },
+        "especificidad": {
+          "ic95": [
+            0.49110320284697506,
+            0.604982206405694
+          ],
+          "replicas_validas": 5000
+        },
+        "precision": {
+          "ic95": [
+            0.3289412768031189,
+            0.4131455399061033
+          ],
+          "replicas_validas": 5000
+        },
+        "f1": {
+          "ic95": [
+            0.43278688524590164,
+            0.5364238410596026
+          ],
+          "replicas_validas": 5000
+        },
+        "roc_auc": {
+          "ic95": [
+            0.5820972940307526,
+            0.7050711743772242
+          ],
+          "replicas_validas": 5000
+        },
+        "pr_auc": {
+          "ic95": [
+            0.3872452372990424,
+            0.5206913468294446
+          ],
+          "replicas_validas": 5000
+        }
+      },
+      "diferencia_pp": {
+        "accuracy": -7.019044203518254,
+        "sensibilidad": 10.754716981132074,
+        "especificidad": -17.536155069281445,
+        "precision": -31.163970055542144,
+        "f1": -15.17702829489902,
+        "roc_auc": -4.3134987701191285,
+        "pr_auc": -17.233869701686295
+      }
+    }
+  }
+}

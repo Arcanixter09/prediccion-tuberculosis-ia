@@ -1,0 +1,1410 @@
+{
+  "diseno": "Exploratorio en desarrollo de Kharitode; 5 pliegues exteriores y 5 interiores agrupados y pareados",
+  "fuente": {
+    "archivo": "Kharitodestudy.zip",
+    "estudio": "Kharitode",
+    "md5": "98c7951b513ebc2d578add6e5971d6fe",
+    "miembro": "Kharitodestudy.csv"
+  },
+  "desarrollo": {
+    "total": 1124,
+    "positivo": 561,
+    "negativo": 563,
+    "sin_clase": 0
+  },
+  "sha256_referencias_v1": {
+    "logistica": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36",
+    "arbol": "ce33b03dcde5d02a5e65c078f264fcdb3f4722c66ae00c0ab84a1fd5e6c714ff"
+  },
+  "versiones": {
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0"
+  },
+  "predictores": {
+    "base": [
+      "grupo_edad",
+      "sexo_femenino",
+      "diabetes_declarada"
+    ],
+    "sintomas": [
+      "grupo_edad",
+      "sexo_femenino",
+      "diabetes_declarada",
+      "tos_reportada",
+      "fiebre_reportada",
+      "sudoracion_nocturna_reportada",
+      "perdida_peso_reportada"
+    ],
+    "clinico_ampliado": [
+      "grupo_edad",
+      "sexo_femenino",
+      "diabetes_declarada",
+      "tos_reportada",
+      "fiebre_reportada",
+      "sudoracion_nocturna_reportada",
+      "perdida_peso_reportada",
+      "vih_positivo",
+      "duracion_mayor_14_dias"
+    ]
+  },
+  "faltantes": {
+    "grupo_edad": 0,
+    "sexo_femenino": 0,
+    "diabetes_declarada": 23,
+    "tos_reportada": 0,
+    "fiebre_reportada": 0,
+    "sudoracion_nocturna_reportada": 0,
+    "perdida_peso_reportada": 0,
+    "vih_positivo": 132,
+    "duracion_mayor_14_dias": 44
+  },
+  "umbrales": {
+    "clasificacion": 0.5
+  },
+  "semillas": {
+    "division": 42,
+    "cv": 43,
+    "modelos": 44,
+    "cv_interior_base": 142
+  },
+  "resumen": {
+    "logistica": {
+      "base": {
+        "roc_auc": {
+          "media": 0.6188047728195358,
+          "de": 0.051795788558748605,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "pr_auc": {
+          "media": 0.6261479880058181,
+          "de": 0.03250025322356708,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": {
+          "media": 0.5791669827222925,
+          "de": 0.05433435847130594,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sensibilidad": {
+          "media": 0.554551201011378,
+          "de": 0.09439327473709201,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "especificidad": {
+          "media": 0.6038084702907711,
+          "de": 0.08696582257438282,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "media": 0.5829716954491148,
+          "de": 0.05504137229727569,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "media": 0.5658020849586156,
+          "de": 0.06804482706944305,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "sintomas": {
+        "roc_auc": {
+          "media": 0.7983313013390609,
+          "de": 0.03762777644193632,
+          "diferencias_pareadas_vs_base": [
+            0.2028286978508218,
+            0.17378024904064526,
+            0.20113201530612235,
+            0.14534608091024037,
+            0.17454559948979587
+          ]
+        },
+        "pr_auc": {
+          "media": 0.8014700248782652,
+          "de": 0.03650472484301594,
+          "diferencias_pareadas_vs_base": [
+            0.2164917385536681,
+            0.18518816141679784,
+            0.18623535683359704,
+            0.1474133880292473,
+            0.14128153952892586
+          ]
+        },
+        "accuracy": {
+          "media": 0.7455493749122069,
+          "de": 0.024630199001456278,
+          "diferencias_pareadas_vs_base": [
+            0.18666666666666665,
+            0.18141592920353988,
+            0.2008928571428572,
+            0.10222222222222221,
+            0.1607142857142857
+          ]
+        },
+        "sensibilidad": {
+          "media": 0.6934102402022757,
+          "de": 0.029241946197057563,
+          "diferencias_pareadas_vs_base": [
+            0.0892857142857143,
+            0.23893805309734512,
+            0.0892857142857143,
+            0.0803571428571428,
+            0.19642857142857145
+          ]
+        },
+        "especificidad": {
+          "media": 0.7975031605562579,
+          "de": 0.029687229175432768,
+          "diferencias_pareadas_vs_base": [
+            0.2831858407079646,
+            0.12389380530973448,
+            0.31249999999999994,
+            0.1238938053097346,
+            0.125
+          ]
+        },
+        "precision": {
+          "media": 0.7737009354208801,
+          "de": 0.028180426468445725,
+          "diferencias_pareadas_vs_base": [
+            0.2311224489795919,
+            0.18746195982958003,
+            0.23399999999999999,
+            0.12019057892844298,
+            0.18087121212121204
+          ]
+        },
+        "f1": {
+          "media": 0.7311677176882716,
+          "de": 0.02589766731725241,
+          "diferencias_pareadas_vs_base": [
+            0.1575533661740558,
+            0.21718313605532646,
+            0.16101425045776607,
+            0.09915433403805496,
+            0.19192307692307686
+          ]
+        }
+      },
+      "clinico_ampliado": {
+        "roc_auc": {
+          "media": 0.8236362902731184,
+          "de": 0.04461995603580805,
+          "diferencias_pareadas_vs_base": [
+            0.24533817951959547,
+            0.18764194533636147,
+            0.22887436224489777,
+            0.17205278128950707,
+            0.19025031887755095
+          ]
+        },
+        "pr_auc": {
+          "media": 0.8104354208850317,
+          "de": 0.04876985306398017,
+          "diferencias_pareadas_vs_base": [
+            0.2420076645570014,
+            0.17882368932983905,
+            0.1832610173466488,
+            0.17605369904776025,
+            0.14129109411481855
+          ]
+        },
+        "accuracy": {
+          "media": 0.7597875403848855,
+          "de": 0.03611436108400381,
+          "diferencias_pareadas_vs_base": [
+            0.18666666666666665,
+            0.1902654867256638,
+            0.2321428571428572,
+            0.13777777777777778,
+            0.15625
+          ]
+        },
+        "sensibilidad": {
+          "media": 0.7256005056890013,
+          "de": 0.07226739483198989,
+          "diferencias_pareadas_vs_base": [
+            0.11607142857142849,
+            0.2123893805309735,
+            0.1517857142857143,
+            0.1785714285714286,
+            0.19642857142857145
+          ]
+        },
+        "especificidad": {
+          "media": 0.7939475347661189,
+          "de": 0.007807677514550974,
+          "diferencias_pareadas_vs_base": [
+            0.256637168141593,
+            0.16814159292035402,
+            0.31249999999999994,
+            0.09734513274336287,
+            0.1160714285714286
+          ]
+        },
+        "precision": {
+          "media": 0.7772527008683808,
+          "de": 0.017666441103485826,
+          "diferencias_pareadas_vs_base": [
+            0.21346153846153848,
+            0.21691902567478605,
+            0.24904672897196256,
+            0.1189458689458689,
+            0.17303186504217427
+          ]
+        },
+        "f1": {
+          "media": 0.7496149376802769,
+          "de": 0.04589330633807164,
+          "diferencias_pareadas_vs_base": [
+            0.16443167305236273,
+            0.21575484286568813,
+            0.20172244378937632,
+            0.14859071059944418,
+            0.18856459330143538
+          ]
+        }
+      }
+    },
+    "arbol": {
+      "base": {
+        "roc_auc": {
+          "media": 0.610158575591036,
+          "de": 0.04680590600685987,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "pr_auc": {
+          "media": 0.6132426035814185,
+          "de": 0.03799014884608238,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "accuracy": {
+          "media": 0.6040641944093272,
+          "de": 0.03581480703153415,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sensibilidad": {
+          "media": 0.5669089759797724,
+          "de": 0.07433385007536908,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "especificidad": {
+          "media": 0.6411820480404551,
+          "de": 0.04082712084024252,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "media": 0.6105873548687097,
+          "de": 0.03230857288514346,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "media": 0.586637392600872,
+          "de": 0.0527717940192164,
+          "diferencias_pareadas_vs_base": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "sintomas": {
+        "roc_auc": {
+          "media": 0.7835951397357439,
+          "de": 0.0272543789190342,
+          "diferencias_pareadas_vs_base": [
+            0.17667509481668753,
+            0.18909076670060299,
+            0.19467474489795922,
+            0.13594342604298348,
+            0.17079878826530615
+          ]
+        },
+        "pr_auc": {
+          "media": 0.7752842142625287,
+          "de": 0.026940045775466007,
+          "diferencias_pareadas_vs_base": [
+            0.1531650670675041,
+            0.15076146307417115,
+            0.22274407615423897,
+            0.11893446388880657,
+            0.16460298322083056
+          ]
+        },
+        "accuracy": {
+          "media": 0.7259421969377721,
+          "de": 0.0306762138967016,
+          "diferencias_pareadas_vs_base": [
+            0.12888888888888883,
+            0.12831858407079644,
+            0.1116071428571429,
+            0.11111111111111105,
+            0.1294642857142857
+          ]
+        },
+        "sensibilidad": {
+          "media": 0.6916403286978507,
+          "de": 0.04898303335643996,
+          "diferencias_pareadas_vs_base": [
+            0.03571428571428581,
+            0.1504424778761061,
+            0.1607142857142857,
+            0.0803571428571428,
+            0.19642857142857145
+          ]
+        },
+        "especificidad": {
+          "media": 0.7599873577749685,
+          "de": 0.07290921464327631,
+          "diferencias_pareadas_vs_base": [
+            0.22123893805309736,
+            0.10619469026548667,
+            0.0625,
+            0.1415929203539823,
+            0.0625
+          ]
+        },
+        "precision": {
+          "media": 0.7455384936078945,
+          "de": 0.049794881018873,
+          "diferencias_pareadas_vs_base": [
+            0.18406593406593408,
+            0.1333333333333333,
+            0.09256351698544096,
+            0.1353135313531354,
+            0.12947937795807984
+          ]
+        },
+        "f1": {
+          "media": 0.7157853956493394,
+          "de": 0.028635029278178025,
+          "diferencias_pareadas_vs_base": [
+            0.10221674876847298,
+            0.14304173665848297,
+            0.12478342749529192,
+            0.10601792573623559,
+            0.16968017658385381
+          ]
+        }
+      },
+      "clinico_ampliado": {
+        "roc_auc": {
+          "media": 0.8025263260651195,
+          "de": 0.02286000593053409,
+          "diferencias_pareadas_vs_base": [
+            0.20203855878634636,
+            0.22123893805309736,
+            0.21496332908163274,
+            0.14096080910240205,
+            0.18263711734693866
+          ]
+        },
+        "pr_auc": {
+          "media": 0.7807417654549569,
+          "de": 0.020167746517340376,
+          "diferencias_pareadas_vs_base": [
+            0.17077038682565726,
+            0.16196872847882304,
+            0.19681229009772017,
+            0.1317503980601059,
+            0.1761940059053857
+          ]
+        },
+        "accuracy": {
+          "media": 0.743767734232336,
+          "de": 0.01932364253714952,
+          "diferencias_pareadas_vs_base": [
+            0.12444444444444436,
+            0.14601769911504425,
+            0.1383928571428571,
+            0.11555555555555552,
+            0.1741071428571429
+          ]
+        },
+        "sensibilidad": {
+          "media": 0.7380214917825537,
+          "de": 0.05525003550790552,
+          "diferencias_pareadas_vs_base": [
+            0.0803571428571429,
+            0.17699115044247782,
+            0.125,
+            0.1875,
+            0.28571428571428575
+          ]
+        },
+        "especificidad": {
+          "media": 0.7495259165613148,
+          "de": 0.020616346868857386,
+          "diferencias_pareadas_vs_base": [
+            0.16814159292035402,
+            0.11504424778761058,
+            0.1517857142857143,
+            0.04424778761061954,
+            0.0625
+          ]
+        },
+        "precision": {
+          "media": 0.7460001154242496,
+          "de": 0.007334211434507946,
+          "diferencias_pareadas_vs_base": [
+            0.1477591036414566,
+            0.14766355140186915,
+            0.1434432823813354,
+            0.08333333333333337,
+            0.15486453201970451
+          ]
+        },
+        "f1": {
+          "media": 0.7411671294037048,
+          "de": 0.027358395797067475,
+          "diferencias_pareadas_vs_base": [
+            0.11248331108144194,
+            0.16389244558258642,
+            0.1341741741741742,
+            0.13359013867488445,
+            0.22850861450107685
+          ]
+        }
+      }
+    }
+  },
+  "pliegues": {
+    "logistica": {
+      "base": [
+        {
+          "pliegue": 1,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 1
+          },
+          "metricas": {
+            "roc_auc": 0.6061551833122629,
+            "pr_auc": 0.6132246264974529,
+            "accuracy": 0.5822222222222222,
+            "sensibilidad": 0.6160714285714286,
+            "especificidad": 0.5486725663716814,
+            "precision": 0.575,
+            "f1": 0.5948275862068966,
+            "confusion": {
+              "VN": 62,
+              "FP": 51,
+              "FN": 43,
+              "VP": 69
+            }
+          }
+        },
+        {
+          "pliegue": 2,
+          "evaluacion": {
+            "total": 226,
+            "positivo": 113,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.6079176129689091,
+            "pr_auc": 0.6136936780641163,
+            "accuracy": 0.5398230088495575,
+            "sensibilidad": 0.45132743362831856,
+            "especificidad": 0.6283185840707964,
+            "precision": 0.5483870967741935,
+            "f1": 0.49514563106796117,
+            "confusion": {
+              "VN": 71,
+              "FP": 42,
+              "FN": 62,
+              "VP": 51
+            }
+          }
+        },
+        {
+          "pliegue": 3,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.5935108418367347,
+            "pr_auc": 0.6217277260821282,
+            "accuracy": 0.5401785714285714,
+            "sensibilidad": 0.5982142857142857,
+            "especificidad": 0.48214285714285715,
+            "precision": 0.536,
+            "f1": 0.5654008438818565,
+            "confusion": {
+              "VN": 54,
+              "FP": 58,
+              "FN": 45,
+              "VP": 67
+            }
+          }
+        },
+        {
+          "pliegue": 4,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 10
+          },
+          "metricas": {
+            "roc_auc": 0.7088732616940581,
+            "pr_auc": 0.6825164953064807,
+            "accuracy": 0.6711111111111111,
+            "sensibilidad": 0.6517857142857143,
+            "especificidad": 0.6902654867256637,
+            "precision": 0.6759259259259259,
+            "f1": 0.6636363636363637,
+            "confusion": {
+              "VN": 78,
+              "FP": 35,
+              "FN": 39,
+              "VP": 73
+            }
+          }
+        },
+        {
+          "pliegue": 5,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.1
+          },
+          "metricas": {
+            "roc_auc": 0.5775669642857143,
+            "pr_auc": 0.599577414078912,
+            "accuracy": 0.5625,
+            "sensibilidad": 0.45535714285714285,
+            "especificidad": 0.6696428571428571,
+            "precision": 0.5795454545454546,
+            "f1": 0.51,
+            "confusion": {
+              "VN": 75,
+              "FP": 37,
+              "FN": 61,
+              "VP": 51
+            }
+          }
+        }
+      ],
+      "sintomas": [
+        {
+          "pliegue": 1,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.1
+          },
+          "metricas": {
+            "roc_auc": 0.8089838811630847,
+            "pr_auc": 0.829716365051121,
+            "accuracy": 0.7688888888888888,
+            "sensibilidad": 0.7053571428571429,
+            "especificidad": 0.831858407079646,
+            "precision": 0.8061224489795918,
+            "f1": 0.7523809523809524,
+            "confusion": {
+              "VN": 94,
+              "FP": 19,
+              "FN": 33,
+              "VP": 79
+            }
+          }
+        },
+        {
+          "pliegue": 2,
+          "evaluacion": {
+            "total": 226,
+            "positivo": 113,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.7816978620095544,
+            "pr_auc": 0.7988818394809142,
+            "accuracy": 0.7212389380530974,
+            "sensibilidad": 0.6902654867256637,
+            "especificidad": 0.7522123893805309,
+            "precision": 0.7358490566037735,
+            "f1": 0.7123287671232876,
+            "confusion": {
+              "VN": 85,
+              "FP": 28,
+              "FN": 35,
+              "VP": 78
+            }
+          }
+        },
+        {
+          "pliegue": 3,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 1
+          },
+          "metricas": {
+            "roc_auc": 0.7946428571428571,
+            "pr_auc": 0.8079630829157253,
+            "accuracy": 0.7410714285714286,
+            "sensibilidad": 0.6875,
+            "especificidad": 0.7946428571428571,
+            "precision": 0.77,
+            "f1": 0.7264150943396226,
+            "confusion": {
+              "VN": 89,
+              "FP": 23,
+              "FN": 35,
+              "VP": 77
+            }
+          }
+        },
+        {
+          "pliegue": 4,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.8542193426042984,
+            "pr_auc": 0.829929883335728,
+            "accuracy": 0.7733333333333333,
+            "sensibilidad": 0.7321428571428571,
+            "especificidad": 0.8141592920353983,
+            "precision": 0.7961165048543689,
+            "f1": 0.7627906976744186,
+            "confusion": {
+              "VN": 92,
+              "FP": 21,
+              "FN": 30,
+              "VP": 82
+            }
+          }
+        },
+        {
+          "pliegue": 5,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.7521125637755102,
+            "pr_auc": 0.7408589536078378,
+            "accuracy": 0.7232142857142857,
+            "sensibilidad": 0.6517857142857143,
+            "especificidad": 0.7946428571428571,
+            "precision": 0.7604166666666666,
+            "f1": 0.7019230769230769,
+            "confusion": {
+              "VN": 89,
+              "FP": 23,
+              "FN": 39,
+              "VP": 73
+            }
+          }
+        }
+      ],
+      "clinico_ampliado": [
+        {
+          "pliegue": 1,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 10
+          },
+          "metricas": {
+            "roc_auc": 0.8514933628318584,
+            "pr_auc": 0.8552322910544543,
+            "accuracy": 0.7688888888888888,
+            "sensibilidad": 0.7321428571428571,
+            "especificidad": 0.8053097345132744,
+            "precision": 0.7884615384615384,
+            "f1": 0.7592592592592593,
+            "confusion": {
+              "VN": 91,
+              "FP": 22,
+              "FN": 30,
+              "VP": 82
+            }
+          }
+        },
+        {
+          "pliegue": 2,
+          "evaluacion": {
+            "total": 226,
+            "positivo": 113,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.7955595583052706,
+            "pr_auc": 0.7925173673939554,
+            "accuracy": 0.7300884955752213,
+            "sensibilidad": 0.6637168141592921,
+            "especificidad": 0.7964601769911505,
+            "precision": 0.7653061224489796,
+            "f1": 0.7109004739336493,
+            "confusion": {
+              "VN": 90,
+              "FP": 23,
+              "FN": 38,
+              "VP": 75
+            }
+          }
+        },
+        {
+          "pliegue": 3,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.8223852040816325,
+            "pr_auc": 0.804988743428777,
+            "accuracy": 0.7723214285714286,
+            "sensibilidad": 0.75,
+            "especificidad": 0.7946428571428571,
+            "precision": 0.7850467289719626,
+            "f1": 0.7671232876712328,
+            "confusion": {
+              "VN": 89,
+              "FP": 23,
+              "FN": 28,
+              "VP": 84
+            }
+          }
+        },
+        {
+          "pliegue": 4,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.8809260429835651,
+            "pr_auc": 0.858570194354241,
+            "accuracy": 0.8088888888888889,
+            "sensibilidad": 0.8303571428571429,
+            "especificidad": 0.7876106194690266,
+            "precision": 0.7948717948717948,
+            "f1": 0.8122270742358079,
+            "confusion": {
+              "VN": 89,
+              "FP": 24,
+              "FN": 19,
+              "VP": 93
+            }
+          }
+        },
+        {
+          "pliegue": 5,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__C": 0.01
+          },
+          "metricas": {
+            "roc_auc": 0.7678172831632653,
+            "pr_auc": 0.7408685081937305,
+            "accuracy": 0.71875,
+            "sensibilidad": 0.6517857142857143,
+            "especificidad": 0.7857142857142857,
+            "precision": 0.7525773195876289,
+            "f1": 0.6985645933014354,
+            "confusion": {
+              "VN": 88,
+              "FP": 24,
+              "FN": 39,
+              "VP": 73
+            }
+          }
+        }
+      ]
+    },
+    "arbol": {
+      "base": [
+        {
+          "pliegue": 1,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 40
+          },
+          "metricas": {
+            "roc_auc": 0.6075379266750949,
+            "pr_auc": 0.6144453953153497,
+            "accuracy": 0.6088888888888889,
+            "sensibilidad": 0.6071428571428571,
+            "especificidad": 0.6106194690265486,
+            "precision": 0.6071428571428571,
+            "f1": 0.6071428571428571,
+            "confusion": {
+              "VN": 69,
+              "FP": 44,
+              "FN": 44,
+              "VP": 68
+            }
+          }
+        },
+        {
+          "pliegue": 2,
+          "evaluacion": {
+            "total": 226,
+            "positivo": 113,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 40
+          },
+          "metricas": {
+            "roc_auc": 0.5750646096013784,
+            "pr_auc": 0.5944929355086298,
+            "accuracy": 0.588495575221239,
+            "sensibilidad": 0.5309734513274337,
+            "especificidad": 0.6460176991150443,
+            "precision": 0.6,
+            "f1": 0.5633802816901409,
+            "confusion": {
+              "VN": 73,
+              "FP": 40,
+              "FN": 53,
+              "VP": 60
+            }
+          }
+        },
+        {
+          "pliegue": 3,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.5904017857142857,
+            "pr_auc": 0.5861041089894383,
+            "accuracy": 0.59375,
+            "sensibilidad": 0.5982142857142857,
+            "especificidad": 0.5892857142857143,
+            "precision": 0.5929203539823009,
+            "f1": 0.5955555555555555,
+            "confusion": {
+              "VN": 66,
+              "FP": 46,
+              "FN": 45,
+              "VP": 67
+            }
+          }
+        },
+        {
+          "pliegue": 4,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 40
+          },
+          "metricas": {
+            "roc_auc": 0.691253160556258,
+            "pr_auc": 0.678510338844495,
+            "accuracy": 0.6622222222222223,
+            "sensibilidad": 0.6428571428571429,
+            "especificidad": 0.6814159292035398,
+            "precision": 0.6666666666666666,
+            "f1": 0.6545454545454545,
+            "confusion": {
+              "VN": 77,
+              "FP": 36,
+              "FN": 40,
+              "VP": 72
+            }
+          }
+        },
+        {
+          "pliegue": 5,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 40
+          },
+          "metricas": {
+            "roc_auc": 0.5865353954081634,
+            "pr_auc": 0.5926602392491791,
+            "accuracy": 0.5669642857142857,
+            "sensibilidad": 0.45535714285714285,
+            "especificidad": 0.6785714285714286,
+            "precision": 0.5862068965517241,
+            "f1": 0.5125628140703518,
+            "confusion": {
+              "VN": 76,
+              "FP": 36,
+              "FN": 61,
+              "VP": 51
+            }
+          }
+        }
+      ],
+      "sintomas": [
+        {
+          "pliegue": 1,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 10
+          },
+          "metricas": {
+            "roc_auc": 0.7842130214917824,
+            "pr_auc": 0.7676104623828538,
+            "accuracy": 0.7377777777777778,
+            "sensibilidad": 0.6428571428571429,
+            "especificidad": 0.831858407079646,
+            "precision": 0.7912087912087912,
+            "f1": 0.7093596059113301,
+            "confusion": {
+              "VN": 94,
+              "FP": 19,
+              "FN": 40,
+              "VP": 72
+            }
+          }
+        },
+        {
+          "pliegue": 2,
+          "evaluacion": {
+            "total": 226,
+            "positivo": 113,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 40
+          },
+          "metricas": {
+            "roc_auc": 0.7641553763019814,
+            "pr_auc": 0.745254398582801,
+            "accuracy": 0.7168141592920354,
+            "sensibilidad": 0.6814159292035398,
+            "especificidad": 0.7522123893805309,
+            "precision": 0.7333333333333333,
+            "f1": 0.7064220183486238,
+            "confusion": {
+              "VN": 85,
+              "FP": 28,
+              "FN": 36,
+              "VP": 77
+            }
+          }
+        },
+        {
+          "pliegue": 3,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.7850765306122449,
+            "pr_auc": 0.8088481851436773,
+            "accuracy": 0.7053571428571429,
+            "sensibilidad": 0.7589285714285714,
+            "especificidad": 0.6517857142857143,
+            "precision": 0.6854838709677419,
+            "f1": 0.7203389830508474,
+            "confusion": {
+              "VN": 73,
+              "FP": 39,
+              "FN": 27,
+              "VP": 85
+            }
+          }
+        },
+        {
+          "pliegue": 4,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.8271965865992414,
+            "pr_auc": 0.7974448027333015,
+            "accuracy": 0.7733333333333333,
+            "sensibilidad": 0.7232142857142857,
+            "especificidad": 0.8230088495575221,
+            "precision": 0.801980198019802,
+            "f1": 0.7605633802816901,
+            "confusion": {
+              "VN": 93,
+              "FP": 20,
+              "FN": 31,
+              "VP": 81
+            }
+          }
+        },
+        {
+          "pliegue": 5,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.7573341836734695,
+            "pr_auc": 0.7572632224700097,
+            "accuracy": 0.6964285714285714,
+            "sensibilidad": 0.6517857142857143,
+            "especificidad": 0.7410714285714286,
+            "precision": 0.7156862745098039,
+            "f1": 0.6822429906542056,
+            "confusion": {
+              "VN": 83,
+              "FP": 29,
+              "FN": 39,
+              "VP": 73
+            }
+          }
+        }
+      ],
+      "clinico_ampliado": [
+        {
+          "pliegue": 1,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 10
+          },
+          "metricas": {
+            "roc_auc": 0.8095764854614412,
+            "pr_auc": 0.785215782141007,
+            "accuracy": 0.7333333333333333,
+            "sensibilidad": 0.6875,
+            "especificidad": 0.7787610619469026,
+            "precision": 0.7549019607843137,
+            "f1": 0.719626168224299,
+            "confusion": {
+              "VN": 88,
+              "FP": 25,
+              "FN": 35,
+              "VP": 77
+            }
+          }
+        },
+        {
+          "pliegue": 2,
+          "evaluacion": {
+            "total": 226,
+            "positivo": 113,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.7963035476544758,
+            "pr_auc": 0.7564616639874528,
+            "accuracy": 0.7345132743362832,
+            "sensibilidad": 0.7079646017699115,
+            "especificidad": 0.7610619469026548,
+            "precision": 0.7476635514018691,
+            "f1": 0.7272727272727273,
+            "confusion": {
+              "VN": 86,
+              "FP": 27,
+              "FN": 33,
+              "VP": 80
+            }
+          }
+        },
+        {
+          "pliegue": 3,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.8053651147959184,
+            "pr_auc": 0.7829163990871585,
+            "accuracy": 0.7321428571428571,
+            "sensibilidad": 0.7232142857142857,
+            "especificidad": 0.7410714285714286,
+            "precision": 0.7363636363636363,
+            "f1": 0.7297297297297297,
+            "confusion": {
+              "VN": 83,
+              "FP": 29,
+              "FN": 31,
+              "VP": 81
+            }
+          }
+        },
+        {
+          "pliegue": 4,
+          "evaluacion": {
+            "total": 225,
+            "positivo": 112,
+            "negativo": 113,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.83221396965866,
+            "pr_auc": 0.8102607369046009,
+            "accuracy": 0.7777777777777778,
+            "sensibilidad": 0.8303571428571429,
+            "especificidad": 0.7256637168141593,
+            "precision": 0.75,
+            "f1": 0.788135593220339,
+            "confusion": {
+              "VN": 82,
+              "FP": 31,
+              "FN": 19,
+              "VP": 93
+            }
+          }
+        },
+        {
+          "pliegue": 5,
+          "evaluacion": {
+            "total": 224,
+            "positivo": 112,
+            "negativo": 112,
+            "sin_clase": 0
+          },
+          "hiperparametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 20
+          },
+          "metricas": {
+            "roc_auc": 0.769172512755102,
+            "pr_auc": 0.7688542451545648,
+            "accuracy": 0.7410714285714286,
+            "sensibilidad": 0.7410714285714286,
+            "especificidad": 0.7410714285714286,
+            "precision": 0.7410714285714286,
+            "f1": 0.7410714285714286,
+            "confusion": {
+              "VN": 83,
+              "FP": 29,
+              "FN": 29,
+              "VP": 83
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,986 @@
+{
+  "ejecutado_utc": "2026-11-19T16:40:16+00:00",
+  "fuente": {
+    "archivo": "Kharitodestudy.zip",
+    "estudio": "Kharitode",
+    "md5": "98c7951b513ebc2d578add6e5971d6fe",
+    "miembro": "Kharitodestudy.csv",
+    "doi": "10.7281/T1/W2AG3A",
+    "version_deposito": "1.1",
+    "publicado": "2020-11-12",
+    "periodo": "julio 2016 a enero 2018",
+    "cohorte_candidata": {
+      "total": 1405,
+      "positivo": 701,
+      "negativo": 704,
+      "sin_clase": 0
+    },
+    "cohorte_publicada": {
+      "total": 1387,
+      "positivo": 701,
+      "negativo": 686
+    },
+    "diferencia_vs_publicado": {
+      "total": 18,
+      "positivo": 0,
+      "negativo": 18
+    }
+  },
+  "versiones": {
+    "python": "3.14.6",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "threadpoolctl": "3.7.0",
+    "cloudpickle": "3.1.3"
+  },
+  "semillas": {
+    "division": 42,
+    "cv": 43,
+    "modelos": 44
+  },
+  "predictores": [
+    "grupo_edad",
+    "sexo_femenino",
+    "diabetes_declarada"
+  ],
+  "candidatas_excluidas": {
+    "vih_positivo": "Origen y disponibilidad temporal de la medida consolidada por verificar.",
+    "tos_reportada": "Día de consulta frente al día o días previos en STOMP-TB.",
+    "fiebre_reportada": "Ventanas diferentes y la pregunta de STOMP-TB incluye escalofríos.",
+    "sudoracion_nocturna_reportada": "Ventanas de captación diferentes."
+  },
+  "estrategia_division": "Primer pliegue de StratifiedGroupKFold (5) como prueba interna; restantes entrenamiento.",
+  "agrupacion": "Coincidencia exacta de campos originales excepto xpert_status_fac; no identifica pacientes.",
+  "cv": {
+    "divisor": "StratifiedGroupKFold",
+    "pliegues": 5,
+    "criterio_busqueda": "ROC-AUC promedio",
+    "optimismo": "Los resultados CV ajustados usan los mismos pliegues que la búsqueda."
+  },
+  "preprocesamiento": {
+    "categorias": "One-hot con dominio documentado y una categoría de ausencia",
+    "imputacion": "Categoría desconocido para edad, -1 para binarias, sin asumir 0",
+    "escalado": "StandardScaler solo para regresión logística"
+  },
+  "umbral": 0.5,
+  "metodo_pr_auc": "Área trapezoidal bajo la curva precisión–sensibilidad",
+  "division": {
+    "entrenamiento": {
+      "total": 1124,
+      "positivo": 561,
+      "negativo": 563,
+      "sin_clase": 0
+    },
+    "prueba_interna": {
+      "total": 281,
+      "positivo": 140,
+      "negativo": 141,
+      "sin_clase": 0
+    },
+    "porcentaje_prueba": 20.0,
+    "grupos_coincidentes_entre_entrenamiento_y_prueba": 0,
+    "grupos_repetidos_en_cohorte": 8,
+    "grupos_que_cruzarian_con_division_ordinaria": 1,
+    "filas_en_esos_grupos": 2,
+    "faltantes": {
+      "entrenamiento": {
+        "grupo_edad": 0,
+        "sexo_femenino": 0,
+        "diabetes_declarada": 23
+      },
+      "prueba_interna": {
+        "grupo_edad": 0,
+        "sexo_femenino": 0,
+        "diabetes_declarada": 9
+      }
+    },
+    "pliegues_cv": [
+      {
+        "entrenamiento": {
+          "total": 899,
+          "positivo": 449,
+          "negativo": 450,
+          "sin_clase": 0
+        },
+        "validacion": {
+          "total": 225,
+          "positivo": 112,
+          "negativo": 113,
+          "sin_clase": 0
+        },
+        "grupos_cruzados": 0
+      },
+      {
+        "entrenamiento": {
+          "total": 898,
+          "positivo": 448,
+          "negativo": 450,
+          "sin_clase": 0
+        },
+        "validacion": {
+          "total": 226,
+          "positivo": 113,
+          "negativo": 113,
+          "sin_clase": 0
+        },
+        "grupos_cruzados": 0
+      },
+      {
+        "entrenamiento": {
+          "total": 900,
+          "positivo": 449,
+          "negativo": 451,
+          "sin_clase": 0
+        },
+        "validacion": {
+          "total": 224,
+          "positivo": 112,
+          "negativo": 112,
+          "sin_clase": 0
+        },
+        "grupos_cruzados": 0
+      },
+      {
+        "entrenamiento": {
+          "total": 899,
+          "positivo": 449,
+          "negativo": 450,
+          "sin_clase": 0
+        },
+        "validacion": {
+          "total": 225,
+          "positivo": 112,
+          "negativo": 113,
+          "sin_clase": 0
+        },
+        "grupos_cruzados": 0
+      },
+      {
+        "entrenamiento": {
+          "total": 900,
+          "positivo": 449,
+          "negativo": 451,
+          "sin_clase": 0
+        },
+        "validacion": {
+          "total": 224,
+          "positivo": 112,
+          "negativo": 112,
+          "sin_clase": 0
+        },
+        "grupos_cruzados": 0
+      }
+    ]
+  },
+  "modelos": {
+    "logistica": {
+      "configuracion_base": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 44,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "grilla": {
+        "modelo__C": [
+          0.01,
+          0.1,
+          1,
+          10
+        ]
+      },
+      "mejores_hiperparametros": {
+        "modelo__C": 0.01
+      },
+      "configuracion_final": {
+        "C": 0.01,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 44,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "busqueda_cv": [
+        {
+          "parametros": {
+            "modelo__C": 0.01
+          },
+          "roc_auc_promedio": 0.6203331275242496,
+          "rango": 1
+        },
+        {
+          "parametros": {
+            "modelo__C": 0.1
+          },
+          "roc_auc_promedio": 0.6182081116915009,
+          "rango": 4
+        },
+        {
+          "parametros": {
+            "modelo__C": 1
+          },
+          "roc_auc_promedio": 0.6198140131512704,
+          "rango": 3
+        },
+        {
+          "parametros": {
+            "modelo__C": 10
+          },
+          "roc_auc_promedio": 0.6200097998221138,
+          "rango": 2
+        }
+      ],
+      "cv_base": {
+        "promedio": {
+          "accuracy": 0.5924729245680573,
+          "sensibilidad": 0.6078539823008849,
+          "especificidad": 0.5771175726927938,
+          "precision": 0.592179192819587,
+          "f1": 0.5960222060971947,
+          "roc_auc": 0.6198140131512704,
+          "pr_auc": 0.6264828551247753
+        },
+        "de_muestral": {
+          "accuracy": 0.04579617409888744,
+          "sensibilidad": 0.09567854909732051,
+          "especificidad": 0.11501886122648809,
+          "precision": 0.049508144963005034,
+          "f1": 0.055789876543534726,
+          "roc_auc": 0.05113084557382327,
+          "pr_auc": 0.03234768870529691
+        },
+        "matriz_acumulada_fuera_de_pliegue": {
+          "VN": 325,
+          "FP": 238,
+          "FN": 220,
+          "VP": 341
+        },
+        "por_pliegue": [
+          {
+            "accuracy": 0.5822222222222222,
+            "sensibilidad": 0.6160714285714286,
+            "especificidad": 0.5486725663716814,
+            "precision": 0.575,
+            "f1": 0.5948275862068966,
+            "roc_auc": 0.6061551833122629,
+            "pr_auc": 0.6132246264974529,
+            "confusion": {
+              "VN": 62,
+              "FP": 51,
+              "FN": 43,
+              "VP": 69
+            }
+          },
+          {
+            "accuracy": 0.588495575221239,
+            "sensibilidad": 0.6017699115044248,
+            "especificidad": 0.5752212389380531,
+            "precision": 0.5862068965517241,
+            "f1": 0.5938864628820961,
+            "roc_auc": 0.6065862636071737,
+            "pr_auc": 0.6096731937665821,
+            "confusion": {
+              "VN": 65,
+              "FP": 48,
+              "FN": 45,
+              "VP": 68
+            }
+          },
+          {
+            "accuracy": 0.5580357142857143,
+            "sensibilidad": 0.7142857142857143,
+            "especificidad": 0.4017857142857143,
+            "precision": 0.54421768707483,
+            "f1": 0.6177606177606177,
+            "roc_auc": 0.5994897959183673,
+            "pr_auc": 0.6246863018830675,
+            "confusion": {
+              "VN": 45,
+              "FP": 67,
+              "FN": 32,
+              "VP": 80
+            }
+          },
+          {
+            "accuracy": 0.6711111111111111,
+            "sensibilidad": 0.6517857142857143,
+            "especificidad": 0.6902654867256637,
+            "precision": 0.6759259259259259,
+            "f1": 0.6636363636363637,
+            "roc_auc": 0.7088732616940581,
+            "pr_auc": 0.6825164953064807,
+            "confusion": {
+              "VN": 78,
+              "FP": 35,
+              "FN": 39,
+              "VP": 73
+            }
+          },
+          {
+            "accuracy": 0.5625,
+            "sensibilidad": 0.45535714285714285,
+            "especificidad": 0.6696428571428571,
+            "precision": 0.5795454545454546,
+            "f1": 0.51,
+            "roc_auc": 0.5779655612244897,
+            "pr_auc": 0.6023136581702928,
+            "confusion": {
+              "VN": 75,
+              "FP": 37,
+              "FN": 61,
+              "VP": 51
+            }
+          }
+        ]
+      },
+      "cv_ajustada": {
+        "promedio": {
+          "accuracy": 0.5791669827222925,
+          "sensibilidad": 0.5527654867256637,
+          "especificidad": 0.605578381795196,
+          "precision": 0.583520822680485,
+          "f1": 0.5651915460722146,
+          "roc_auc": 0.6203331275242496,
+          "pr_auc": 0.6266331344804993
+        },
+        "de_muestral": {
+          "accuracy": 0.056210585461243724,
+          "sensibilidad": 0.09301285029557588,
+          "especificidad": 0.08922595138059558,
+          "precision": 0.057880695887896065,
+          "f1": 0.06856479907901514,
+          "roc_auc": 0.0571234942758346,
+          "pr_auc": 0.035400332210055924
+        },
+        "matriz_acumulada_fuera_de_pliegue": {
+          "VN": 341,
+          "FP": 222,
+          "FN": 251,
+          "VP": 310
+        },
+        "por_pliegue": [
+          {
+            "accuracy": 0.5777777777777777,
+            "sensibilidad": 0.6071428571428571,
+            "especificidad": 0.5486725663716814,
+            "precision": 0.5714285714285714,
+            "f1": 0.5887445887445888,
+            "roc_auc": 0.5999525916561316,
+            "pr_auc": 0.6088478696276813,
+            "confusion": {
+              "VN": 62,
+              "FP": 51,
+              "FN": 44,
+              "VP": 68
+            }
+          },
+          {
+            "accuracy": 0.5398230088495575,
+            "sensibilidad": 0.45132743362831856,
+            "especificidad": 0.6283185840707964,
+            "precision": 0.5483870967741935,
+            "f1": 0.49514563106796117,
+            "roc_auc": 0.6079176129689091,
+            "pr_auc": 0.6136936780641163,
+            "confusion": {
+              "VN": 71,
+              "FP": 42,
+              "FN": 62,
+              "VP": 51
+            }
+          },
+          {
+            "accuracy": 0.5401785714285714,
+            "sensibilidad": 0.5982142857142857,
+            "especificidad": 0.48214285714285715,
+            "precision": 0.536,
+            "f1": 0.5654008438818565,
+            "roc_auc": 0.5935108418367347,
+            "pr_auc": 0.6217277260821282,
+            "confusion": {
+              "VN": 54,
+              "FP": 58,
+              "FN": 45,
+              "VP": 67
+            }
+          },
+          {
+            "accuracy": 0.6755555555555556,
+            "sensibilidad": 0.6517857142857143,
+            "especificidad": 0.6991150442477876,
+            "precision": 0.6822429906542056,
+            "f1": 0.6666666666666666,
+            "roc_auc": 0.7208043615676359,
+            "pr_auc": 0.6884378162850779,
+            "confusion": {
+              "VN": 79,
+              "FP": 34,
+              "FN": 39,
+              "VP": 73
+            }
+          },
+          {
+            "accuracy": 0.5625,
+            "sensibilidad": 0.45535714285714285,
+            "especificidad": 0.6696428571428571,
+            "precision": 0.5795454545454546,
+            "f1": 0.51,
+            "roc_auc": 0.5794802295918368,
+            "pr_auc": 0.600458582343492,
+            "confusion": {
+              "VN": 75,
+              "FP": 37,
+              "FN": 61,
+              "VP": 51
+            }
+          }
+        ]
+      },
+      "prueba_interna": {
+        "accuracy": 0.6548042704626335,
+        "sensibilidad": 0.6642857142857143,
+        "especificidad": 0.6453900709219859,
+        "precision": 0.6503496503496503,
+        "f1": 0.657243816254417,
+        "roc_auc": 0.6842705167173252,
+        "pr_auc": 0.6290872520851148,
+        "confusion": {
+          "VN": 91,
+          "FP": 50,
+          "FN": 47,
+          "VP": 93
+        }
+      }
+    },
+    "arbol": {
+      "configuracion_base": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 44,
+        "splitter": "best"
+      },
+      "grilla": {
+        "modelo__criterion": [
+          "gini",
+          "entropy"
+        ],
+        "modelo__max_depth": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "modelo__min_samples_leaf": [
+          40,
+          20,
+          10
+        ]
+      },
+      "mejores_hiperparametros": {
+        "modelo__criterion": "gini",
+        "modelo__max_depth": 5,
+        "modelo__min_samples_leaf": 40
+      },
+      "configuracion_final": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 40,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 44,
+        "splitter": "best"
+      },
+      "busqueda_cv": [
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 2,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.5816727194049365,
+          "rango": 19
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 2,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.5816727194049365,
+          "rango": 19
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 2,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.5816727194049365,
+          "rango": 19
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.5961760840388313,
+          "rango": 13
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.5961760840388313,
+          "rango": 13
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.5961760840388313,
+          "rango": 13
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.6121051396148757,
+          "rango": 5
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.6121051396148757,
+          "rango": 5
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.6061941265047605,
+          "rango": 9
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.612322518383969,
+          "rango": 1
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.612322518383969,
+          "rango": 1
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "gini",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.6054575877873469,
+          "rango": 11
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 2,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.5816727194049365,
+          "rango": 19
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 2,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.5816727194049365,
+          "rango": 19
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 2,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.5816727194049365,
+          "rango": 19
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.5961760840388313,
+          "rango": 13
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.5961760840388313,
+          "rango": 13
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 3,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.5961760840388313,
+          "rango": 13
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.6121051396148757,
+          "rango": 5
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.6121051396148757,
+          "rango": 5
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 4,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.6061941265047605,
+          "rango": 9
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 40
+          },
+          "roc_auc_promedio": 0.612322518383969,
+          "rango": 1
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 20
+          },
+          "roc_auc_promedio": 0.612322518383969,
+          "rango": 1
+        },
+        {
+          "parametros": {
+            "modelo__criterion": "entropy",
+            "modelo__max_depth": 5,
+            "modelo__min_samples_leaf": 10
+          },
+          "roc_auc_promedio": 0.6054575877873469,
+          "rango": 11
+        }
+      ],
+      "cv_base": {
+        "promedio": {
+          "accuracy": 0.6093620241606967,
+          "sensibilidad": 0.5668773704171934,
+          "especificidad": 0.6517541087231352,
+          "precision": 0.617822261430004,
+          "f1": 0.5899440699468069,
+          "roc_auc": 0.6196061140531277,
+          "pr_auc": 0.6147962696672803
+        },
+        "de_muestral": {
+          "accuracy": 0.04007612422192832,
+          "sensibilidad": 0.07539180523164957,
+          "especificidad": 0.04787498168861697,
+          "precision": 0.039161194630904006,
+          "f1": 0.05590803097580909,
+          "roc_auc": 0.04101826865527752,
+          "pr_auc": 0.0337918324145322
+        },
+        "matriz_acumulada_fuera_de_pliegue": {
+          "VN": 367,
+          "FP": 196,
+          "FN": 243,
+          "VP": 318
+        },
+        "por_pliegue": [
+          {
+            "accuracy": 0.6177777777777778,
+            "sensibilidad": 0.5892857142857143,
+            "especificidad": 0.6460176991150443,
+            "precision": 0.6226415094339622,
+            "f1": 0.6055045871559633,
+            "roc_auc": 0.6177307206068268,
+            "pr_auc": 0.6339861871869658,
+            "confusion": {
+              "VN": 73,
+              "FP": 40,
+              "FN": 46,
+              "VP": 66
+            }
+          },
+          {
+            "accuracy": 0.6150442477876106,
+            "sensibilidad": 0.5486725663716814,
+            "especificidad": 0.6814159292035398,
+            "precision": 0.6326530612244898,
+            "f1": 0.5876777251184834,
+            "roc_auc": 0.6158273944709844,
+            "pr_auc": 0.5915222490426362,
+            "confusion": {
+              "VN": 77,
+              "FP": 36,
+              "FN": 51,
+              "VP": 62
+            }
+          },
+          {
+            "accuracy": 0.5892857142857143,
+            "sensibilidad": 0.6071428571428571,
+            "especificidad": 0.5714285714285714,
+            "precision": 0.5862068965517241,
+            "f1": 0.5964912280701754,
+            "roc_auc": 0.5938695790816327,
+            "pr_auc": 0.5954792909508908,
+            "confusion": {
+              "VN": 64,
+              "FP": 48,
+              "FN": 44,
+              "VP": 68
+            }
+          },
+          {
+            "accuracy": 0.6666666666666666,
+            "sensibilidad": 0.6428571428571429,
+            "especificidad": 0.6902654867256637,
+            "precision": 0.6728971962616822,
+            "f1": 0.6575342465753424,
+            "roc_auc": 0.6880135903919089,
+            "pr_auc": 0.665295443281598,
+            "confusion": {
+              "VN": 78,
+              "FP": 35,
+              "FN": 40,
+              "VP": 72
+            }
+          },
+          {
+            "accuracy": 0.5580357142857143,
+            "sensibilidad": 0.44642857142857145,
+            "especificidad": 0.6696428571428571,
+            "precision": 0.5747126436781609,
+            "f1": 0.5025125628140703,
+            "roc_auc": 0.5825892857142857,
+            "pr_auc": 0.5876981778743111,
+            "confusion": {
+              "VN": 75,
+              "FP": 37,
+              "FN": 62,
+              "VP": 50
+            }
+          }
+        ]
+      },
+      "cv_ajustada": {
+        "promedio": {
+          "accuracy": 0.6040641944093272,
+          "sensibilidad": 0.5669089759797724,
+          "especificidad": 0.6411820480404551,
+          "precision": 0.6105873548687097,
+          "f1": 0.586637392600872,
+          "roc_auc": 0.612322518383969,
+          "pr_auc": 0.6162198721949081
+        },
+        "de_muestral": {
+          "accuracy": 0.03581480703153415,
+          "sensibilidad": 0.07433385007536908,
+          "especificidad": 0.04082712084024252,
+          "precision": 0.03230857288514346,
+          "f1": 0.0527717940192164,
+          "roc_auc": 0.04526794100820596,
+          "pr_auc": 0.035876926362074485
+        },
+        "matriz_acumulada_fuera_de_pliegue": {
+          "VN": 361,
+          "FP": 202,
+          "FN": 243,
+          "VP": 318
+        },
+        "por_pliegue": [
+          {
+            "accuracy": 0.6088888888888889,
+            "sensibilidad": 0.6071428571428571,
+            "especificidad": 0.6106194690265486,
+            "precision": 0.6071428571428571,
+            "f1": 0.6071428571428571,
+            "roc_auc": 0.6075379266750949,
+            "pr_auc": 0.6144453953153497,
+            "confusion": {
+              "VN": 69,
+              "FP": 44,
+              "FN": 44,
+              "VP": 68
+            }
+          },
+          {
+            "accuracy": 0.588495575221239,
+            "sensibilidad": 0.5309734513274337,
+            "especificidad": 0.6460176991150443,
+            "precision": 0.6,
+            "f1": 0.5633802816901409,
+            "roc_auc": 0.5807424230558383,
+            "pr_auc": 0.6014445249792585,
+            "confusion": {
+              "VN": 73,
+              "FP": 40,
+              "FN": 53,
+              "VP": 60
+            }
+          },
+          {
+            "accuracy": 0.59375,
+            "sensibilidad": 0.5982142857142857,
+            "especificidad": 0.5892857142857143,
+            "precision": 0.5929203539823009,
+            "f1": 0.5955555555555555,
+            "roc_auc": 0.5955436862244899,
+            "pr_auc": 0.5940388625862587,
+            "confusion": {
+              "VN": 66,
+              "FP": 46,
+              "FN": 45,
+              "VP": 67
+            }
+          },
+          {
+            "accuracy": 0.6622222222222223,
+            "sensibilidad": 0.6428571428571429,
+            "especificidad": 0.6814159292035398,
+            "precision": 0.6666666666666666,
+            "f1": 0.6545454545454545,
+            "roc_auc": 0.691253160556258,
+            "pr_auc": 0.678510338844495,
+            "confusion": {
+              "VN": 77,
+              "FP": 36,
+              "FN": 40,
+              "VP": 72
+            }
+          },
+          {
+            "accuracy": 0.5669642857142857,
+            "sensibilidad": 0.45535714285714285,
+            "especificidad": 0.6785714285714286,
+            "precision": 0.5862068965517241,
+            "f1": 0.5125628140703518,
+            "roc_auc": 0.5865353954081634,
+            "pr_auc": 0.5926602392491791,
+            "confusion": {
+              "VN": 76,
+              "FP": 36,
+              "FN": 61,
+              "VP": 51
+            }
+          }
+        ]
+      },
+      "prueba_interna": {
+        "accuracy": 0.6619217081850534,
+        "sensibilidad": 0.6,
+        "especificidad": 0.723404255319149,
+        "precision": 0.6829268292682927,
+        "f1": 0.6387832699619772,
+        "roc_auc": 0.6893110435663627,
+        "pr_auc": 0.6258898886260382,
+        "confusion": {
+          "VN": 102,
+          "FP": 39,
+          "FN": 56,
+          "VP": 84
+        }
+      }
+    }
+  },
+  "archivos_modelos": {
+    "logistica": {
+      "archivo": "logistica.joblib",
+      "sha256": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36"
+    },
+    "arbol": {
+      "archivo": "arbol.joblib",
+      "sha256": "ce33b03dcde5d02a5e65c078f264fcdb3f4722c66ae00c0ab84a1fd5e6c714ff"
+    }
+  },
+  "limitaciones": [
+    "Kharitode provisional con 18 negativos adicionales respecto a la publicación.",
+    "Muestreo de controles y selección de sintomáticos.",
+    "Sin identificadores para verificar repeticiones de pacientes no idénticas ni agrupar por sede.",
+    "Evaluación exclusivamente interna; puntajes sin calibración clínica."
+  ]
+}

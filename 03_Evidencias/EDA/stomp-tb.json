@@ -1,0 +1,1257 @@
+{
+  "archivo": "STOMPstudy.zip",
+  "estudio": "STOMP-TB",
+  "md5": "8fcdbbd3e1bb9774546061fe6c868cc6",
+  "miembro": "STOMPstudy.csv",
+  "miembros_crc_verificado": [
+    "STOMPstudy.csv",
+    "STOMPstudy_readme.xlsx"
+  ],
+  "registros": 387,
+  "variables": 30,
+  "filas_duplicadas_excedentes": 4,
+  "filas_en_grupos_duplicados": 8,
+  "columnas": [
+    {
+      "columna": "age_group",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "string",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 5,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "sex_female",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "hivcat1",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "medical_conditions___8",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "medical_conditions___3",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "medical_conditions___2",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "hba1c_informed",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 382,
+      "porcentaje_faltante": 98.71,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___1",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___2",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___3",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___5",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___7",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___4",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___6",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___8",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symptoms_past_week___9",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "weight_loss",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "9",
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "cough_weeks",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 3,
+      "porcentaje_faltante": 0.78,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 25,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "hemoptysis_weeks",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 370,
+      "porcentaje_faltante": 95.61,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 6,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "weightloss_weeks",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 216,
+      "porcentaje_faltante": 55.81,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 21,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "nightsweats_weeks",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 300,
+      "porcentaje_faltante": 77.52,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 16,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "feverchills_weeks",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 273,
+      "porcentaje_faltante": 70.54,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 14,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "highest_grade_education",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "8",
+        "NA"
+      ],
+      "distintos_no_faltantes": 7,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "treated_past",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "9",
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "smoked_tobacco_in_past",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 36,
+      "porcentaje_faltante": 9.3,
+      "codigos_faltantes_declarados": [
+        "9",
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "smoke_tobacco",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "9",
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "why_a_case_xpert",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 315,
+      "porcentaje_faltante": 81.4,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "com_why_a_case_xpert",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 353,
+      "porcentaje_faltante": 91.21,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "why_a_ctrl_xpert",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 177,
+      "porcentaje_faltante": 45.74,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "com_why_a_ctrl_xpert",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 316,
+      "porcentaje_faltante": 81.65,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    }
+  ],
+  "posible_fuga_por_nombre_o_etiqueta": [
+    "why_a_case_xpert",
+    "com_why_a_case_xpert",
+    "why_a_ctrl_xpert",
+    "com_why_a_ctrl_xpert"
+  ],
+  "objetivo": {
+    "columna": "xpert_reconstituido",
+    "codigos": {
+      "positiva": "1",
+      "negativa": "2"
+    },
+    "distribucion": [
+      {
+        "valor": "positiva",
+        "registros": 106,
+        "porcentaje": 27.39
+      },
+      {
+        "valor": "negativa",
+        "registros": 281,
+        "porcentaje": 72.61
+      },
+      {
+        "valor": "otro código",
+        "registros": 0,
+        "porcentaje": 0.0
+      },
+      {
+        "valor": "faltante",
+        "registros": 0,
+        "porcentaje": 0.0
+      }
+    ]
+  },
+  "posible_fuga_por_coincidencia_binaria": [],
+  "literales_NA": 2741,
+  "variables_con_NA": 11,
+  "tipos_semanticos": {
+    "numericas": [
+      "cough_weeks",
+      "hemoptysis_weeks",
+      "weightloss_weeks",
+      "nightsweats_weeks",
+      "feverchills_weeks"
+    ],
+    "categoricas": [
+      "age_group",
+      "sex_female",
+      "hivcat1",
+      "medical_conditions___8",
+      "medical_conditions___3",
+      "medical_conditions___2",
+      "hba1c_informed",
+      "symptoms_past_week___1",
+      "symptoms_past_week___2",
+      "symptoms_past_week___3",
+      "symptoms_past_week___5",
+      "symptoms_past_week___7",
+      "symptoms_past_week___4",
+      "symptoms_past_week___6",
+      "symptoms_past_week___8",
+      "symptoms_past_week___9",
+      "weight_loss",
+      "highest_grade_education",
+      "treated_past",
+      "smoked_tobacco_in_past",
+      "smoke_tobacco",
+      "why_a_case_xpert",
+      "com_why_a_case_xpert",
+      "why_a_ctrl_xpert",
+      "com_why_a_ctrl_xpert"
+    ]
+  },
+  "auditoria_columnas": {
+    "age_group": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "[15,25)",
+        "[25,35)",
+        "[35,45)",
+        "[45,55)",
+        "[55,99)"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "[15,25)",
+          "registros": 86,
+          "porcentaje": 22.22
+        },
+        {
+          "valor": "[25,35)",
+          "registros": 129,
+          "porcentaje": 33.33
+        },
+        {
+          "valor": "[35,45)",
+          "registros": 99,
+          "porcentaje": 25.58
+        },
+        {
+          "valor": "[45,55)",
+          "registros": 53,
+          "porcentaje": 13.7
+        },
+        {
+          "valor": "[55,99)",
+          "registros": 20,
+          "porcentaje": 5.17
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "sex_female": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 188,
+          "porcentaje": 48.58
+        },
+        {
+          "valor": "1",
+          "registros": 199,
+          "porcentaje": 51.42
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "hivcat1": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 256,
+          "porcentaje": 66.15
+        },
+        {
+          "valor": "1",
+          "registros": 131,
+          "porcentaje": 33.85
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "medical_conditions___8": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 387,
+          "porcentaje": 100.0
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "medical_conditions___3": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 383,
+          "porcentaje": 98.97
+        },
+        {
+          "valor": "1",
+          "registros": 4,
+          "porcentaje": 1.03
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "medical_conditions___2": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 379,
+          "porcentaje": 97.93
+        },
+        {
+          "valor": "1",
+          "registros": 8,
+          "porcentaje": 2.07
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "hba1c_informed": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 3,
+          "porcentaje": 0.78
+        },
+        {
+          "valor": "1",
+          "registros": 2,
+          "porcentaje": 0.52
+        },
+        {
+          "valor": "NA",
+          "registros": 382,
+          "porcentaje": 98.71
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___1": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 3,
+          "porcentaje": 0.78
+        },
+        {
+          "valor": "1",
+          "registros": 384,
+          "porcentaje": 99.22
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___2": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 370,
+          "porcentaje": 95.61
+        },
+        {
+          "valor": "1",
+          "registros": 17,
+          "porcentaje": 4.39
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___3": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 273,
+          "porcentaje": 70.54
+        },
+        {
+          "valor": "1",
+          "registros": 114,
+          "porcentaje": 29.46
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___5": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 300,
+          "porcentaje": 77.52
+        },
+        {
+          "valor": "1",
+          "registros": 87,
+          "porcentaje": 22.48
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___7": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 247,
+          "porcentaje": 63.82
+        },
+        {
+          "valor": "1",
+          "registros": 140,
+          "porcentaje": 36.18
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___4": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 317,
+          "porcentaje": 81.91
+        },
+        {
+          "valor": "1",
+          "registros": 70,
+          "porcentaje": 18.09
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___6": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 314,
+          "porcentaje": 81.14
+        },
+        {
+          "valor": "1",
+          "registros": 73,
+          "porcentaje": 18.86
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___8": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 387,
+          "porcentaje": 100.0
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symptoms_past_week___9": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 387,
+          "porcentaje": 100.0
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "weight_loss": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 216,
+          "porcentaje": 55.81
+        },
+        {
+          "valor": "1",
+          "registros": 171,
+          "porcentaje": 44.19
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        9
+      ],
+      "fuera_de_dominio": []
+    },
+    "cough_weeks": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 19,
+      "no_enteros": 0,
+      "minimo": 0.0,
+      "mediana": 3.0,
+      "maximo": 123.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "hemoptysis_weeks": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 7,
+      "no_enteros": 0,
+      "minimo": 0.0,
+      "mediana": 1.0,
+      "maximo": 21.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "weightloss_weeks": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 11,
+      "no_enteros": 0,
+      "minimo": 0.0,
+      "mediana": 4.0,
+      "maximo": 88.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "nightsweats_weeks": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 5,
+      "no_enteros": 0,
+      "minimo": 0.0,
+      "mediana": 2.0,
+      "maximo": 84.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "feverchills_weeks": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 12,
+      "no_enteros": 0,
+      "minimo": 0.0,
+      "mediana": 2.0,
+      "maximo": 24.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "highest_grade_education": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 151,
+          "porcentaje": 39.02
+        },
+        {
+          "valor": "2",
+          "registros": 105,
+          "porcentaje": 27.13
+        },
+        {
+          "valor": "3",
+          "registros": 69,
+          "porcentaje": 17.83
+        },
+        {
+          "valor": "4",
+          "registros": 32,
+          "porcentaje": 8.27
+        },
+        {
+          "valor": "5",
+          "registros": 3,
+          "porcentaje": 0.78
+        },
+        {
+          "valor": "7",
+          "registros": 1,
+          "porcentaje": 0.26
+        },
+        {
+          "valor": "9",
+          "registros": 26,
+          "porcentaje": 6.72
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        8
+      ],
+      "fuera_de_dominio": []
+    },
+    "treated_past": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 331,
+          "porcentaje": 85.53
+        },
+        {
+          "valor": "1",
+          "registros": 56,
+          "porcentaje": 14.47
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        9
+      ],
+      "fuera_de_dominio": []
+    },
+    "smoked_tobacco_in_past": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 292,
+          "porcentaje": 75.45
+        },
+        {
+          "valor": "1",
+          "registros": 59,
+          "porcentaje": 15.25
+        },
+        {
+          "valor": "NA",
+          "registros": 36,
+          "porcentaje": 9.3
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        9
+      ],
+      "fuera_de_dominio": []
+    },
+    "smoke_tobacco": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 351,
+          "porcentaje": 90.7
+        },
+        {
+          "valor": "1",
+          "registros": 36,
+          "porcentaje": 9.3
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        9
+      ],
+      "fuera_de_dominio": []
+    },
+    "why_a_case_xpert": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 72,
+          "porcentaje": 18.6
+        },
+        {
+          "valor": "NA",
+          "registros": 315,
+          "porcentaje": 81.4
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "com_why_a_case_xpert": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 34,
+          "porcentaje": 8.79
+        },
+        {
+          "valor": "NA",
+          "registros": 353,
+          "porcentaje": 91.21
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "why_a_ctrl_xpert": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "2",
+        "3",
+        "4"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "2",
+          "registros": 210,
+          "porcentaje": 54.26
+        },
+        {
+          "valor": "NA",
+          "registros": 177,
+          "porcentaje": 45.74
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "com_why_a_ctrl_xpert": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "2",
+        "3",
+        "4"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "2",
+          "registros": 71,
+          "porcentaje": 18.35
+        },
+        {
+          "valor": "NA",
+          "registros": 316,
+          "porcentaje": 81.65
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    }
+  },
+  "controles_de_coherencia": {
+    "regla_xpert": "Se exige un único campo informado: 1 en los dos campos de caso o 2 en los dos de control",
+    "campos_fuente_xpert": [
+      "why_a_case_xpert",
+      "com_why_a_case_xpert",
+      "why_a_ctrl_xpert",
+      "com_why_a_ctrl_xpert"
+    ],
+    "campos_xpert_informados_por_fila": [
+      {
+        "valor": "1",
+        "registros": 387,
+        "porcentaje": 100.0
+      }
+    ],
+    "discordancias_sintoma_y_campo_duracion": {
+      "cough_weeks": 0,
+      "hemoptysis_weeks": 0,
+      "weightloss_weeks": 0,
+      "nightsweats_weeks": 0,
+      "feverchills_weeks": 0
+    },
+    "duraciones_mayores_de_52_semanas_para_revision": {
+      "cough_weeks": 3,
+      "hemoptysis_weeks": 0,
+      "weightloss_weeks": 2,
+      "nightsweats_weeks": 1,
+      "feverchills_weeks": 0
+    }
+  },
+  "conteos_publicados": {
+    "positiva": 106,
+    "negativa": 281
+  },
+  "diferencia_frente_al_articulo": {
+    "positiva": 0,
+    "negativa": 0
+  }
+}

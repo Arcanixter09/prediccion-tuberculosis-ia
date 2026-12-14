@@ -1,0 +1,164 @@
+{
+  "alcance": "Encabezados CSV y diccionarios originales. Sin valores clínicos ni etiquetas por fila.",
+  "fuentes": [
+    {
+      "archivo": "Kharitodestudy.zip",
+      "estudio": "Kharitode",
+      "md5": "98c7951b513ebc2d578add6e5971d6fe",
+      "miembro_csv": "Kharitodestudy.csv",
+      "diccionario": "Kharitodestudy_readme.xlsx",
+      "hoja": "data-dictionary",
+      "campos": {
+        "hiv_status_fac": {
+          "celdas": "A10:C10",
+          "definicion": "What is your HIV status?",
+          "codigos": "1 Positive\n2 Negative\n3 Unknown\n99 Refused"
+        },
+        "symp_fac___1": {
+          "celdas": "A15:C15",
+          "definicion": "On the day of your clinic visit, which of the following symptoms did you have? -- Cough",
+          "codigos": null
+        },
+        "symp_fac___2": {
+          "celdas": "A16:C16",
+          "definicion": "On the day of your clinic visit, which of the following symptoms did you have? -- Fever",
+          "codigos": null
+        },
+        "symp_fac___3": {
+          "celdas": "A17:C17",
+          "definicion": "On the day of your clinic visit, which of the following symptoms did you have? -- Weight loss (more than 5 kg, or enough to make my clothes loose)",
+          "codigos": null
+        },
+        "symp_fac___4": {
+          "celdas": "A18:C18",
+          "definicion": "On the day of your clinic visit, which of the following symptoms did you have? -- Drenching sweats at night",
+          "codigos": null
+        },
+        "symp_fac___11": {
+          "celdas": "A20:C20",
+          "definicion": "On the day of your clinic visit, which of the following symptoms did you have? -- No symptoms (for example, came for routine checkup of accompanying someone else)",
+          "codigos": null
+        },
+        "symp_fac___99": {
+          "celdas": "A21:C21",
+          "definicion": "On the day of your clinic visit, which of the following symptoms did you have? -- Missing",
+          "codigos": null
+        },
+        "length_symp_unit_fac": {
+          "celdas": "A22:C22",
+          "definicion": "How long had you had that symptom before you came to clinic that day? Enter unit of response. Can only be one unit",
+          "codigos": "1 Days\n2 Weeks\n3 Months\n4 Years\n77 Unknown"
+        },
+        "length_symp_mnt_fac": {
+          "celdas": "A23:C23",
+          "definicion": "months",
+          "codigos": null
+        },
+        "length_symp_yr_fac": {
+          "celdas": "A24:C24",
+          "definicion": "years",
+          "codigos": null
+        },
+        "length_symp_days_fac": {
+          "celdas": "A25:C25",
+          "definicion": "days",
+          "codigos": null
+        },
+        "length_symp_wk_fac": {
+          "celdas": "A26:C26",
+          "definicion": "weeks",
+          "codigos": null
+        }
+      }
+    },
+    {
+      "archivo": "STOMPstudy.zip",
+      "estudio": "STOMP-TB",
+      "md5": "8fcdbbd3e1bb9774546061fe6c868cc6",
+      "miembro_csv": "STOMPstudy.csv",
+      "diccionario": "STOMPstudy_readme.xlsx",
+      "hoja": "data_dictionary",
+      "campos": {
+        "hivcat1": {
+          "celdas": "A4:C4",
+          "definicion": "HIV status",
+          "codigos": "0 Negative    1 Positive"
+        },
+        "symptoms_past_week___1": {
+          "celdas": "A9:C9",
+          "definicion": "Which of the following symptoms do you have currently? (currently can mean today or within the past few days.) - Cough",
+          "codigos": null
+        },
+        "symptoms_past_week___2": {
+          "celdas": "A10:C10",
+          "definicion": "Which of the following symptoms do you have currently? (currently can mean today or within the past few days.) - Coughing up blood",
+          "codigos": null
+        },
+        "symptoms_past_week___3": {
+          "celdas": "A11:C11",
+          "definicion": "Which of the following symptoms do you have currently? (currently can mean today or within the past few days.) - Unexplained fever or chills",
+          "codigos": null
+        },
+        "symptoms_past_week___5": {
+          "celdas": "A12:C12",
+          "definicion": "Which of the following symptoms do you have currently? (currently can mean today or within the past few days.) - Drenching sweats at night",
+          "codigos": null
+        },
+        "symptoms_past_week___8": {
+          "celdas": "A16:C16",
+          "definicion": "Which of the following symptoms do you have currently? (currently can mean today or within the past few days.) - None of the above",
+          "codigos": null
+        },
+        "symptoms_past_week___9": {
+          "celdas": "A17:C17",
+          "definicion": "Which of the following symptoms do you have currently? (currently can mean today or within the past few days.) - Unknown/refused",
+          "codigos": null
+        },
+        "weight_loss": {
+          "celdas": "A18:C18",
+          "definicion": "Within the past twelve months, have you experienced weight loss of more than 5 kg, or enough to make your clothes loose?",
+          "codigos": "1 Yes\n0 No\n9 Unknown/refused"
+        },
+        "cough_weeks": {
+          "celdas": "A19:C19",
+          "definicion": "ou said that you currently have a cough. Now looking back in time, for how long have you had this cough? (Interviewer should record answer in weeks.)",
+          "codigos": null
+        },
+        "hemoptysis_weeks": {
+          "celdas": "A20:C20",
+          "definicion": "You said that you are currently coughing up blood. Now looking back in time, for how long have you been coughing blood?\n(Interviewer should record answer in weeks.)",
+          "codigos": null
+        },
+        "weightloss_weeks": {
+          "celdas": "A21:C21",
+          "definicion": "How long ago did you first notice your weight loss? (record answer in weeks)",
+          "codigos": null
+        },
+        "nightsweats_weeks": {
+          "celdas": "A22:C22",
+          "definicion": "You said that you currently have sweats at night. Now looking back in time, for how long have you had sweats at night?\n(Interviewer should record answer in weeks.)",
+          "codigos": null
+        },
+        "feverchills_weeks": {
+          "celdas": "A23:C23",
+          "definicion": "You said that you currently have a fever or chills. Now looking back in time, for how long have you had fever or chills? (Interviewer should record answer in weeks.)",
+          "codigos": null
+        }
+      }
+    }
+  ],
+  "sha256_v1": {
+    "01_Software/entrenar_kharitode.py": "670212ae5b7837e63594040c6c27f330b462afa1e445c98bbf854fe55425eda5",
+    "01_Software/armonizar.py": "714074ce40c28a03a07b0837de27c3f4b2dda666dfbf1fe5fb5deb89b157da1a",
+    "01_Software/eda.py": "43ced96a2b45f216cebf7a3087de0dbc82fd759c2247f1ac000707b2365b3a41",
+    "01_Software/eda_estudios.py": "cdefdc210050004345578a455abe81a8d2c319b8a8eaaa648871a1990d43a908",
+    "01_Software/requirements.txt": "f65655aab4be8cd311b56b98dfb0cdffffe295573631b1389be2cd60c6373ebf",
+    "01_Software/modelos/evaluacion_interna/logistica.joblib": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36",
+    "01_Software/modelos/evaluacion_interna/arbol.joblib": "ce33b03dcde5d02a5e65c078f264fcdb3f4722c66ae00c0ab84a1fd5e6c714ff",
+    "03_Evidencias/Evaluacion_Interna/resultados.json": "f28c23dd0f59a874dfdd0d38da0e902faf9ee0ce084997641479c965f8486f87",
+    "03_Evidencias/Evaluacion_Interna/tablas.md": "01224072f7fe1e10b49939df3330ec0d0ed62845e5f814f5549d1b82e5135b6f",
+    "03_Evidencias/Evaluacion_Interna/figura-1-roc.png": "6c93e05addb973df1323427f74c0d9a8cc576562d827c87b7cc2e9867530433b",
+    "03_Evidencias/Evaluacion_Interna/figura-2-pr.png": "f4cc6fad56638c404e8d8a091e55d519bb399855525fcac3463b9cb89518ebc3",
+    "03_Evidencias/Evaluacion_Interna/figura-3-matrices.png": "72be2aba59e6d024fe9baeaf3871d2104dc646e239e7a95eec4c64e298d45eb2"
+  }
+}

@@ -1,0 +1,10 @@
+﻿.venv*/
+venv/
+.runtime*/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+01_Software/datos/originales/

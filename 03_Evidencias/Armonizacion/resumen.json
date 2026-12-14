@@ -1,0 +1,260 @@
+[
+  {
+    "archivo": "Kharitodestudy.zip",
+    "estudio": "Kharitode",
+    "md5": "98c7951b513ebc2d578add6e5971d6fe",
+    "miembro": "Kharitodestudy.csv",
+    "extracto_completo": {
+      "clases": {
+        "total": 1634,
+        "positivo": 765,
+        "negativo": 869,
+        "sin_clase": 0
+      },
+      "faltantes": {
+        "grupo_edad": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sexo_femenino": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "vih_positivo": {
+          "n": 187,
+          "porcentaje": 11.44
+        },
+        "diabetes_declarada": {
+          "n": 41,
+          "porcentaje": 2.51
+        },
+        "tos_reportada": {
+          "n": 22,
+          "porcentaje": 1.35
+        },
+        "fiebre_reportada": {
+          "n": 22,
+          "porcentaje": 1.35
+        },
+        "sudoracion_nocturna_reportada": {
+          "n": 22,
+          "porcentaje": 1.35
+        }
+      },
+      "filas_con_todos_los_predictores_informados": 1417
+    },
+    "candidato": {
+      "clases": {
+        "total": 1405,
+        "positivo": 701,
+        "negativo": 704,
+        "sin_clase": 0
+      },
+      "faltantes": {
+        "grupo_edad": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sexo_femenino": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "vih_positivo": {
+          "n": 157,
+          "porcentaje": 11.17
+        },
+        "diabetes_declarada": {
+          "n": 32,
+          "porcentaje": 2.28
+        },
+        "tos_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "fiebre_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sudoracion_nocturna_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        }
+      },
+      "filas_con_todos_los_predictores_informados": 1234
+    },
+    "duraciones_en_extracto_completo": {
+      "length_symp_days_fac": {
+        "otras_unidades_o_salto": 1224,
+        "unidad_o_sintoma_sin_confirmar": 203,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 207,
+        "codigo_999_en_origen": 0
+      },
+      "length_symp_wk_fac": {
+        "otras_unidades_o_salto": 828,
+        "unidad_o_sintoma_sin_confirmar": 203,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 603,
+        "codigo_999_en_origen": 0
+      },
+      "length_symp_mnt_fac": {
+        "otras_unidades_o_salto": 893,
+        "unidad_o_sintoma_sin_confirmar": 203,
+        "aplica_sin_duracion_valida": 5,
+        "duraciones_disponibles": 533,
+        "codigo_999_en_origen": 5
+      },
+      "length_symp_yr_fac": {
+        "otras_unidades_o_salto": 1348,
+        "unidad_o_sintoma_sin_confirmar": 203,
+        "aplica_sin_duracion_valida": 1,
+        "duraciones_disponibles": 82,
+        "codigo_999_en_origen": 1
+      },
+      "seek_care_days_fac": {
+        "otras_unidades_o_salto": 171,
+        "unidad_o_sintoma_sin_confirmar": 241,
+        "aplica_sin_duracion_valida": 10,
+        "duraciones_disponibles": 1212,
+        "codigo_999_en_origen": 10
+      },
+      "seek_care_wks_fac": {
+        "otras_unidades_o_salto": 1238,
+        "unidad_o_sintoma_sin_confirmar": 241,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 155,
+        "codigo_999_en_origen": 0
+      },
+      "seek_care_mth_fac": {
+        "otras_unidades_o_salto": 1378,
+        "unidad_o_sintoma_sin_confirmar": 241,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 15,
+        "codigo_999_en_origen": 0
+      },
+      "seek_care_yr_fac": {
+        "otras_unidades_o_salto": 1392,
+        "unidad_o_sintoma_sin_confirmar": 241,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 1,
+        "codigo_999_en_origen": 0
+      }
+    }
+  },
+  {
+    "archivo": "STOMPstudy.zip",
+    "estudio": "STOMP-TB",
+    "md5": "8fcdbbd3e1bb9774546061fe6c868cc6",
+    "miembro": "STOMPstudy.csv",
+    "extracto_completo": {
+      "clases": {
+        "total": 387,
+        "positivo": 106,
+        "negativo": 281,
+        "sin_clase": 0
+      },
+      "faltantes": {
+        "grupo_edad": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sexo_femenino": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "vih_positivo": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "diabetes_declarada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "tos_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "fiebre_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sudoracion_nocturna_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        }
+      },
+      "filas_con_todos_los_predictores_informados": 387
+    },
+    "candidato": {
+      "clases": {
+        "total": 387,
+        "positivo": 106,
+        "negativo": 281,
+        "sin_clase": 0
+      },
+      "faltantes": {
+        "grupo_edad": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sexo_femenino": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "vih_positivo": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "diabetes_declarada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "tos_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "fiebre_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        },
+        "sudoracion_nocturna_reportada": {
+          "n": 0,
+          "porcentaje": 0.0
+        }
+      },
+      "filas_con_todos_los_predictores_informados": 387
+    },
+    "duraciones_en_extracto_completo": {
+      "cough_weeks": {
+        "otras_unidades_o_salto": 3,
+        "unidad_o_sintoma_sin_confirmar": 0,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 384
+      },
+      "hemoptysis_weeks": {
+        "otras_unidades_o_salto": 370,
+        "unidad_o_sintoma_sin_confirmar": 0,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 17
+      },
+      "weightloss_weeks": {
+        "otras_unidades_o_salto": 216,
+        "unidad_o_sintoma_sin_confirmar": 0,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 171
+      },
+      "nightsweats_weeks": {
+        "otras_unidades_o_salto": 300,
+        "unidad_o_sintoma_sin_confirmar": 0,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 87
+      },
+      "feverchills_weeks": {
+        "otras_unidades_o_salto": 273,
+        "unidad_o_sintoma_sin_confirmar": 0,
+        "aplica_sin_duracion_valida": 0,
+        "duraciones_disponibles": 114
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "estado": "provisional",
+  "columnas": [
+    "grupo_edad",
+    "sexo_femenino",
+    "vih_positivo",
+    "diabetes_declarada",
+    "tos_reportada",
+    "fiebre_reportada",
+    "sudoracion_nocturna_reportada"
+  ]
+}

@@ -1,0 +1,1523 @@
+{
+  "archivo": "Kharitodestudy.zip",
+  "estudio": "Kharitode",
+  "md5": "98c7951b513ebc2d578add6e5971d6fe",
+  "miembro": "Kharitodestudy.csv",
+  "miembros_crc_verificado": [
+    "Kharitodestudy.csv",
+    "Kharitodestudy_readme.xlsx"
+  ],
+  "registros": 1634,
+  "variables": 34,
+  "filas_duplicadas_excedentes": 12,
+  "filas_en_grupos_duplicados": 22,
+  "columnas": [
+    {
+      "columna": "consent",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "new_suspect_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "ic_adult_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "ic_adol_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1608,
+      "porcentaje_faltante": 98.41,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "facility_crf_complete",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "xpert_status_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "age_group",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "string",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 5,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "sex",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "hiv_status_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "3",
+        "99",
+        "NA"
+      ],
+      "distintos_no_faltantes": 4,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "other_conditions_fac___1",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "other_conditions_fac___3",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "other_conditions_fac___88",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "other_conditions_fac___99",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___1",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___2",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___3",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___4",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___5",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___11",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "length_symp_unit_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 203,
+      "porcentaje_faltante": 12.42,
+      "codigos_faltantes_declarados": [
+        "77",
+        "NA"
+      ],
+      "distintos_no_faltantes": 4,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "length_symp_mnt_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1096,
+      "porcentaje_faltante": 67.07,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 12,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "length_symp_yr_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1551,
+      "porcentaje_faltante": 94.92,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 11,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "length_symp_days_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1427,
+      "porcentaje_faltante": 87.33,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 12,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "length_symp_wk_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1031,
+      "porcentaje_faltante": 63.1,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 7,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "symp_fac___99",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 0,
+      "porcentaje_faltante": 0.0,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "educ_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 14,
+      "porcentaje_faltante": 0.86,
+      "codigos_faltantes_declarados": [
+        "99",
+        "NA"
+      ],
+      "distintos_no_faltantes": 15,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "on_arvs_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1002,
+      "porcentaje_faltante": 61.32,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 3,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "dx_tb_past_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 25,
+      "porcentaje_faltante": 1.53,
+      "codigos_faltantes_declarados": [
+        "77",
+        "NA"
+      ],
+      "distintos_no_faltantes": 2,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "smk_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 16,
+      "porcentaje_faltante": 0.98,
+      "codigos_faltantes_declarados": [
+        "88",
+        "99",
+        "NA"
+      ],
+      "distintos_no_faltantes": 3,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "seek_care_unit_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 241,
+      "porcentaje_faltante": 14.75,
+      "codigos_faltantes_declarados": [
+        "77",
+        "NA"
+      ],
+      "distintos_no_faltantes": 4,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "seek_care_days_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 412,
+      "porcentaje_faltante": 25.21,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 11,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "seek_care_wks_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1479,
+      "porcentaje_faltante": 90.51,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 5,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "seek_care_mth_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1619,
+      "porcentaje_faltante": 99.08,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 4,
+      "constante_entre_presentes": false,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    },
+    {
+      "columna": "seek_care_yr_fac",
+      "etiqueta": null,
+      "tipo_lectura": "string",
+      "tipo_observado": "texto con formato entero",
+      "faltantes": 1633,
+      "porcentaje_faltante": 99.94,
+      "codigos_faltantes_declarados": [
+        "NA"
+      ],
+      "distintos_no_faltantes": 1,
+      "constante_entre_presentes": true,
+      "totalmente_faltante": false,
+      "valores_con_espacios_externos": 0
+    }
+  ],
+  "posible_fuga_por_nombre_o_etiqueta": [],
+  "objetivo": {
+    "columna": "xpert_status_fac",
+    "codigos": {
+      "positiva": "1",
+      "negativa": "2"
+    },
+    "distribucion": [
+      {
+        "valor": "positiva",
+        "registros": 765,
+        "porcentaje": 46.82
+      },
+      {
+        "valor": "negativa",
+        "registros": 869,
+        "porcentaje": 53.18
+      },
+      {
+        "valor": "otro código",
+        "registros": 0,
+        "porcentaje": 0.0
+      },
+      {
+        "valor": "faltante",
+        "registros": 0,
+        "porcentaje": 0.0
+      }
+    ]
+  },
+  "posible_fuga_por_coincidencia_binaria": [],
+  "literales_NA": 12963,
+  "variables_con_NA": 11,
+  "tipos_semanticos": {
+    "numericas": [
+      "length_symp_days_fac",
+      "length_symp_wk_fac",
+      "length_symp_mnt_fac",
+      "length_symp_yr_fac",
+      "seek_care_days_fac",
+      "seek_care_wks_fac",
+      "seek_care_mth_fac",
+      "seek_care_yr_fac"
+    ],
+    "categoricas": [
+      "consent",
+      "new_suspect_fac",
+      "ic_adult_fac",
+      "ic_adol_fac",
+      "facility_crf_complete",
+      "xpert_status_fac",
+      "age_group",
+      "sex",
+      "hiv_status_fac",
+      "other_conditions_fac___1",
+      "other_conditions_fac___3",
+      "other_conditions_fac___88",
+      "other_conditions_fac___99",
+      "symp_fac___1",
+      "symp_fac___2",
+      "symp_fac___3",
+      "symp_fac___4",
+      "symp_fac___5",
+      "symp_fac___11",
+      "length_symp_unit_fac",
+      "symp_fac___99",
+      "educ_fac",
+      "on_arvs_fac",
+      "dx_tb_past_fac",
+      "smk_fac",
+      "seek_care_unit_fac"
+    ]
+  },
+  "auditoria_columnas": {
+    "consent": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 1634,
+          "porcentaje": 100.0
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "new_suspect_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 1634,
+          "porcentaje": 100.0
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "ic_adult_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "77"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 1608,
+          "porcentaje": 98.41
+        },
+        {
+          "valor": "77",
+          "registros": 26,
+          "porcentaje": 1.59
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "ic_adol_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 26,
+          "porcentaje": 1.59
+        },
+        {
+          "valor": "NA",
+          "registros": 1608,
+          "porcentaje": 98.41
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "facility_crf_complete": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "2",
+          "registros": 1634,
+          "porcentaje": 100.0
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": [
+        {
+          "valor": "2",
+          "registros": 1634,
+          "porcentaje": 100.0
+        }
+      ]
+    },
+    "xpert_status_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 765,
+          "porcentaje": 46.82
+        },
+        {
+          "valor": "2",
+          "registros": 869,
+          "porcentaje": 53.18
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "age_group": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "[15,25)",
+        "[25,35)",
+        "[35,45)",
+        "[45,55)",
+        "[55,99)"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "[15,25)",
+          "registros": 240,
+          "porcentaje": 14.69
+        },
+        {
+          "valor": "[25,35)",
+          "registros": 333,
+          "porcentaje": 20.38
+        },
+        {
+          "valor": "[35,45)",
+          "registros": 385,
+          "porcentaje": 23.56
+        },
+        {
+          "valor": "[45,55)",
+          "registros": 343,
+          "porcentaje": 20.99
+        },
+        {
+          "valor": "[55,99)",
+          "registros": 333,
+          "porcentaje": 20.38
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "sex": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 830,
+          "porcentaje": 50.8
+        },
+        {
+          "valor": "2",
+          "registros": 804,
+          "porcentaje": 49.2
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "hiv_status_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "99"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 632,
+          "porcentaje": 38.68
+        },
+        {
+          "valor": "2",
+          "registros": 815,
+          "porcentaje": 49.88
+        },
+        {
+          "valor": "77",
+          "registros": 139,
+          "porcentaje": 8.51
+        },
+        {
+          "valor": "88",
+          "registros": 48,
+          "porcentaje": 2.94
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        3,
+        99
+      ],
+      "fuera_de_dominio": [
+        {
+          "valor": "77",
+          "registros": 139,
+          "porcentaje": 74.33
+        },
+        {
+          "valor": "88",
+          "registros": 48,
+          "porcentaje": 25.67
+        }
+      ]
+    },
+    "other_conditions_fac___1": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 739,
+          "porcentaje": 45.23
+        },
+        {
+          "valor": "1",
+          "registros": 895,
+          "porcentaje": 54.77
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "other_conditions_fac___3": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1582,
+          "porcentaje": 96.82
+        },
+        {
+          "valor": "1",
+          "registros": 52,
+          "porcentaje": 3.18
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "other_conditions_fac___88": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1623,
+          "porcentaje": 99.33
+        },
+        {
+          "valor": "1",
+          "registros": 11,
+          "porcentaje": 0.67
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "other_conditions_fac___99": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1604,
+          "porcentaje": 98.16
+        },
+        {
+          "valor": "1",
+          "registros": 30,
+          "porcentaje": 1.84
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symp_fac___1": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 355,
+          "porcentaje": 21.73
+        },
+        {
+          "valor": "1",
+          "registros": 1279,
+          "porcentaje": 78.27
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symp_fac___2": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1155,
+          "porcentaje": 70.69
+        },
+        {
+          "valor": "1",
+          "registros": 479,
+          "porcentaje": 29.31
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symp_fac___3": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1100,
+          "porcentaje": 67.32
+        },
+        {
+          "valor": "1",
+          "registros": 534,
+          "porcentaje": 32.68
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symp_fac___4": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1055,
+          "porcentaje": 64.57
+        },
+        {
+          "valor": "1",
+          "registros": 579,
+          "porcentaje": 35.43
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symp_fac___5": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1229,
+          "porcentaje": 75.21
+        },
+        {
+          "valor": "1",
+          "registros": 405,
+          "porcentaje": 24.79
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "symp_fac___11": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1548,
+          "porcentaje": 94.74
+        },
+        {
+          "valor": "1",
+          "registros": 86,
+          "porcentaje": 5.26
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "length_symp_unit_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "77"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 207,
+          "porcentaje": 12.67
+        },
+        {
+          "valor": "2",
+          "registros": 603,
+          "porcentaje": 36.9
+        },
+        {
+          "valor": "3",
+          "registros": 538,
+          "porcentaje": 32.93
+        },
+        {
+          "valor": "4",
+          "registros": 83,
+          "porcentaje": 5.08
+        },
+        {
+          "valor": "77",
+          "registros": 98,
+          "porcentaje": 6.0
+        },
+        {
+          "valor": "NA",
+          "registros": 105,
+          "porcentaje": 6.43
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        77
+      ],
+      "fuera_de_dominio": []
+    },
+    "length_symp_mnt_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 2.0,
+      "maximo": 999.0,
+      "codigo_999_sin_documentar": 5
+    },
+    "length_symp_yr_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 2.0,
+      "maximo": 999.0,
+      "codigo_999_sin_documentar": 1
+    },
+    "length_symp_days_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 3.0,
+      "maximo": 15.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "length_symp_wk_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 2.0,
+      "maximo": 7.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "symp_fac___99": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1"
+      ],
+      "fuente_del_dominio": "observado",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 1612,
+          "porcentaje": 98.65
+        },
+        {
+          "valor": "1",
+          "registros": 22,
+          "porcentaje": 1.35
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": []
+    },
+    "educ_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "99"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "0",
+          "registros": 147,
+          "porcentaje": 9.0
+        },
+        {
+          "valor": "1",
+          "registros": 14,
+          "porcentaje": 0.86
+        },
+        {
+          "valor": "10",
+          "registros": 188,
+          "porcentaje": 11.51
+        },
+        {
+          "valor": "11",
+          "registros": 249,
+          "porcentaje": 15.24
+        },
+        {
+          "valor": "12",
+          "registros": 319,
+          "porcentaje": 19.52
+        },
+        {
+          "valor": "13",
+          "registros": 111,
+          "porcentaje": 6.79
+        },
+        {
+          "valor": "14",
+          "registros": 24,
+          "porcentaje": 1.47
+        },
+        {
+          "valor": "2",
+          "registros": 23,
+          "porcentaje": 1.41
+        },
+        {
+          "valor": "3",
+          "registros": 40,
+          "porcentaje": 2.45
+        },
+        {
+          "valor": "4",
+          "registros": 47,
+          "porcentaje": 2.88
+        },
+        {
+          "valor": "5",
+          "registros": 64,
+          "porcentaje": 3.92
+        },
+        {
+          "valor": "6",
+          "registros": 38,
+          "porcentaje": 2.33
+        },
+        {
+          "valor": "7",
+          "registros": 107,
+          "porcentaje": 6.55
+        },
+        {
+          "valor": "8",
+          "registros": 133,
+          "porcentaje": 8.14
+        },
+        {
+          "valor": "9",
+          "registros": 116,
+          "porcentaje": 7.1
+        },
+        {
+          "valor": "99",
+          "registros": 14,
+          "porcentaje": 0.86
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        99
+      ],
+      "fuera_de_dominio": []
+    },
+    "on_arvs_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": null,
+      "fuente_del_dominio": null,
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 562,
+          "porcentaje": 34.39
+        },
+        {
+          "valor": "2",
+          "registros": 69,
+          "porcentaje": 4.22
+        },
+        {
+          "valor": "77",
+          "registros": 1,
+          "porcentaje": 0.06
+        },
+        {
+          "valor": "NA",
+          "registros": 1002,
+          "porcentaje": 61.32
+        }
+      ],
+      "codigos_ausencia_documentados": [],
+      "fuera_de_dominio": null
+    },
+    "dx_tb_past_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "77"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 255,
+          "porcentaje": 15.61
+        },
+        {
+          "valor": "2",
+          "registros": 1354,
+          "porcentaje": 82.86
+        },
+        {
+          "valor": "77",
+          "registros": 25,
+          "porcentaje": 1.53
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        77
+      ],
+      "fuera_de_dominio": []
+    },
+    "smk_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "88",
+        "99"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 294,
+          "porcentaje": 17.99
+        },
+        {
+          "valor": "2",
+          "registros": 252,
+          "porcentaje": 15.42
+        },
+        {
+          "valor": "3",
+          "registros": 1072,
+          "porcentaje": 65.61
+        },
+        {
+          "valor": "99",
+          "registros": 16,
+          "porcentaje": 0.98
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        88,
+        99
+      ],
+      "fuera_de_dominio": []
+    },
+    "seek_care_unit_fac": {
+      "tipo_semantico": "categórica codificada",
+      "dominio": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "77"
+      ],
+      "fuente_del_dominio": "diccionario",
+      "distribucion_observada": [
+        {
+          "valor": "1",
+          "registros": 1222,
+          "porcentaje": 74.79
+        },
+        {
+          "valor": "2",
+          "registros": 155,
+          "porcentaje": 9.49
+        },
+        {
+          "valor": "3",
+          "registros": 15,
+          "porcentaje": 0.92
+        },
+        {
+          "valor": "4",
+          "registros": 1,
+          "porcentaje": 0.06
+        },
+        {
+          "valor": "77",
+          "registros": 241,
+          "porcentaje": 14.75
+        }
+      ],
+      "codigos_ausencia_documentados": [
+        77
+      ],
+      "fuera_de_dominio": []
+    },
+    "seek_care_days_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 1.0,
+      "maximo": 999.0,
+      "codigo_999_sin_documentar": 10
+    },
+    "seek_care_wks_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 1.0,
+      "maximo": 7.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "seek_care_mth_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 1.0,
+      "maximo": 6.0,
+      "codigo_999_sin_documentar": 0
+    },
+    "seek_care_yr_fac": {
+      "tipo_semantico": "duración numérica",
+      "no_numericos": 0,
+      "negativos": 0,
+      "ceros": 0,
+      "no_enteros": 0,
+      "minimo": 1.0,
+      "mediana": 1.0,
+      "maximo": 1.0,
+      "codigo_999_sin_documentar": 0
+    }
+  },
+  "controles_de_coherencia": {
+    "xpert_con_al_menos_un_sintoma_en_las_cinco_casillas": [
+      {
+        "valor": "1",
+        "registros": 714,
+        "porcentaje": 49.97
+      },
+      {
+        "valor": "2",
+        "registros": 715,
+        "porcentaje": 50.03
+      }
+    ],
+    "xpert_con_al_menos_un_sintoma_clasico": [
+      {
+        "valor": "1",
+        "registros": 702,
+        "porcentaje": 49.89
+      },
+      {
+        "valor": "2",
+        "registros": 705,
+        "porcentaje": 50.11
+      }
+    ],
+    "xpert_con_marca_sin_sintomas": [
+      {
+        "valor": "1",
+        "registros": 12,
+        "porcentaje": 13.95
+      },
+      {
+        "valor": "2",
+        "registros": 74,
+        "porcentaje": 86.05
+      }
+    ],
+    "marca_faltante_de_sintomas_con_sintoma_marcado": 2,
+    "discordancias_unidad_y_campo_de_duracion": {
+      "length_symp_unit_fac": 0,
+      "seek_care_unit_fac": 0
+    }
+  },
+  "conteos_publicados": {
+    "positiva": 701,
+    "negativa": 686
+  },
+  "diferencia_frente_al_articulo": {
+    "positiva": 64,
+    "negativa": 183
+  }
+}

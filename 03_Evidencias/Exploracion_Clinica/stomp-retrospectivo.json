@@ -1,0 +1,164 @@
+{
+  "alcance": "Evaluación retrospectiva con aproximaciones de armonización",
+  "fuente": {
+    "archivo": "STOMPstudy.zip",
+    "estudio": "STOMP-TB",
+    "md5": "8fcdbbd3e1bb9774546061fe6c868cc6",
+    "miembro": "STOMPstudy.csv"
+  },
+  "cohorte": {
+    "total": 387,
+    "positivo": 106,
+    "negativo": 281,
+    "sin_clase": 0
+  },
+  "umbral": 0.5,
+  "sha256": {
+    "v1": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36",
+    "candidata": "a43e804532f0139c330f03d58b9fa40febec707df6cbc19eb92d971fc2c3ceda"
+  },
+  "faltantes": {
+    "grupo_edad": 0,
+    "sexo_femenino": 0,
+    "diabetes_declarada": 0,
+    "tos_reportada": 0,
+    "fiebre_reportada": 0,
+    "sudoracion_nocturna_reportada": 0,
+    "perdida_peso_reportada": 0,
+    "vih_positivo": 0,
+    "duracion_mayor_14_dias": 0
+  },
+  "modelos": {
+    "base": {
+      "roc_auc": 0.6501880077888941,
+      "pr_auc": 0.4557224076435024,
+      "accuracy": 0.5348837209302325,
+      "sensibilidad": 0.7830188679245284,
+      "especificidad": 0.4412811387900356,
+      "precision": 0.3458333333333333,
+      "f1": 0.4797687861271676,
+      "confusion": {
+        "VN": 124,
+        "FP": 157,
+        "FN": 23,
+        "VP": 83
+      }
+    },
+    "candidata": {
+      "roc_auc": 0.7771939837507553,
+      "pr_auc": 0.5608347232984636,
+      "accuracy": 0.6847545219638242,
+      "sensibilidad": 0.7735849056603774,
+      "especificidad": 0.6512455516014235,
+      "precision": 0.45555555555555555,
+      "f1": 0.5734265734265734,
+      "confusion": {
+        "VN": 183,
+        "FP": 98,
+        "FN": 24,
+        "VP": 82
+      }
+    }
+  },
+  "deltas": {
+    "roc_auc": 0.12700597596186125,
+    "pr_auc": 0.10511231565496121,
+    "accuracy": 0.14987080103359174,
+    "sensibilidad": -0.009433962264150941,
+    "especificidad": 0.2099644128113879,
+    "precision": 0.10972222222222222,
+    "f1": 0.09365778729940583
+  },
+  "bootstrap_pareado": {
+    "replicas": 2000,
+    "semilla": 20261201,
+    "ic95_deltas": {
+      "roc_auc": [
+        0.0628462197005305,
+        0.19133653394212036
+      ],
+      "pr_auc": [
+        0.012447668727475759,
+        0.20555928260546386
+      ]
+    }
+  },
+  "por_campos_xpert": {
+    "sin_com": {
+      "registros": {
+        "total": 282,
+        "positivo": 72,
+        "negativo": 210,
+        "sin_clase": 0
+      },
+      "base": {
+        "roc_auc": 0.6569444444444444,
+        "pr_auc": 0.45582825332761867,
+        "accuracy": 0.5283687943262412,
+        "sensibilidad": 0.7916666666666666,
+        "especificidad": 0.4380952380952381,
+        "precision": 0.32571428571428573,
+        "f1": 0.46153846153846156,
+        "confusion": {
+          "VN": 92,
+          "FP": 118,
+          "FN": 15,
+          "VP": 57
+        }
+      },
+      "candidata": {
+        "roc_auc": 0.8049933862433862,
+        "pr_auc": 0.613589753765006,
+        "accuracy": 0.6843971631205674,
+        "sensibilidad": 0.8055555555555556,
+        "especificidad": 0.6428571428571429,
+        "precision": 0.43609022556390975,
+        "f1": 0.5658536585365853,
+        "confusion": {
+          "VN": 135,
+          "FP": 75,
+          "FN": 14,
+          "VP": 58
+        }
+      }
+    },
+    "con_com": {
+      "registros": {
+        "total": 105,
+        "positivo": 34,
+        "negativo": 71,
+        "sin_clase": 0
+      },
+      "base": {
+        "roc_auc": 0.6356669428334712,
+        "pr_auc": 0.4625052312892301,
+        "accuracy": 0.5523809523809524,
+        "sensibilidad": 0.7647058823529411,
+        "especificidad": 0.4507042253521127,
+        "precision": 0.4,
+        "f1": 0.5252525252525253,
+        "confusion": {
+          "VN": 32,
+          "FP": 39,
+          "FN": 8,
+          "VP": 26
+        }
+      },
+      "candidata": {
+        "roc_auc": 0.7191383595691797,
+        "pr_auc": 0.4980698026475471,
+        "accuracy": 0.6857142857142857,
+        "sensibilidad": 0.7058823529411765,
+        "especificidad": 0.676056338028169,
+        "precision": 0.5106382978723404,
+        "f1": 0.5925925925925926,
+        "confusion": {
+          "VN": 48,
+          "FP": 23,
+          "FN": 10,
+          "VP": 24
+        }
+      }
+    }
+  }
+}

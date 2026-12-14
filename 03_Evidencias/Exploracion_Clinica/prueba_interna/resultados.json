@@ -1,0 +1,82 @@
+{
+  "fuente": {
+    "archivo": "Kharitodestudy.zip",
+    "estudio": "Kharitode",
+    "md5": "98c7951b513ebc2d578add6e5971d6fe",
+    "miembro": "Kharitodestudy.csv"
+  },
+  "umbral": 0.5,
+  "algoritmo": "regresion_logistica",
+  "desarrollo": {
+    "total": 1124,
+    "positivo": 561,
+    "negativo": 563,
+    "sin_clase": 0
+  },
+  "prueba_interna": {
+    "total": 281,
+    "positivo": 140,
+    "negativo": 141,
+    "sin_clase": 0
+  },
+  "predictores": [
+    "grupo_edad",
+    "sexo_femenino",
+    "diabetes_declarada",
+    "tos_reportada",
+    "fiebre_reportada",
+    "sudoracion_nocturna_reportada",
+    "perdida_peso_reportada",
+    "vih_positivo",
+    "duracion_mayor_14_dias"
+  ],
+  "ajuste": {
+    "modelo__C": 0.01
+  },
+  "modelo": {
+    "archivo": "logistica-clinica.joblib",
+    "sha256": "a43e804532f0139c330f03d58b9fa40febec707df6cbc19eb92d971fc2c3ceda"
+  },
+  "sha256_linea_base_v1": "8357779cf716f03e5be7d34c5f02c5e95afeb190a1070962d0b54e5f8d652a36",
+  "modelos": {
+    "base": {
+      "roc_auc": 0.6842705167173252,
+      "pr_auc": 0.6290872520851148,
+      "accuracy": 0.6548042704626335,
+      "sensibilidad": 0.6642857142857143,
+      "especificidad": 0.6453900709219859,
+      "precision": 0.6503496503496503,
+      "f1": 0.657243816254417,
+      "confusion": {
+        "VN": 91,
+        "FP": 50,
+        "FN": 47,
+        "VP": 93
+      }
+    },
+    "candidata": {
+      "roc_auc": 0.8295339412360689,
+      "pr_auc": 0.817514422720208,
+      "accuracy": 0.7651245551601423,
+      "sensibilidad": 0.7214285714285714,
+      "especificidad": 0.8085106382978723,
+      "precision": 0.7890625,
+      "f1": 0.753731343283582,
+      "confusion": {
+        "VN": 114,
+        "FP": 27,
+        "FN": 39,
+        "VP": 101
+      }
+    }
+  },
+  "diferencias_candidata_menos_base": {
+    "roc_auc": 0.14526342451874374,
+    "pr_auc": 0.18842717063509318,
+    "accuracy": 0.11032028469750887,
+    "sensibilidad": 0.05714285714285716,
+    "especificidad": 0.16312056737588643,
+    "precision": 0.1387128496503497,
+    "f1": 0.09648752702916508
+  }
+}
