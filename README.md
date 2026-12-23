@@ -1,42 +1,68 @@
 # Tamizaje de tuberculosis pulmonar con aprendizaje automático
 
-![Python](https://img.shields.io/badge/Python-3.13-315C7B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8-087F78) ![Streamlit](https://img.shields.io/badge/Streamlit-Altair-315C7B)
+¿Cuánto mejora la clasificación al sumar dos pruebas de sangre al puntaje de una radiografía? Al evaluar cinco países del estudio **R2D2 TB**, la ROC-AUC media pasó de **0,905 a 0,939**. Cada país se evaluó con un modelo entrenado en los otros cuatro.
 
-¿Cuánto mejora la clasificación al añadir dos mediciones sanguíneas a un puntaje radiográfico? En cinco países del estudio **R2D2 TB**, la ROC-AUC media pasó de **0,905 a 0,939** al incorporar ambas mediciones. El equipo evaluó cada país con datos de entrenamiento de los otros cuatro.
-
-[Informe final](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf) · [Resultados](#resultados) · [Galería](#galería) · [Ejecución local](#ejecución-local)
-
-![Panel de inicio con indicadores de la validación geográfica](03_Evidencias/Capturas/inicio.png)
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="03_Evidencias/Graficos/roc-por-pais-movil.svg">
+    <img src="03_Evidencias/Graficos/roc-por-pais.svg" width="100%" alt="ROC-AUC por país. India: de 0,904 a 0,952. Sudáfrica: de 0,919 a 0,950. Vietnam: de 0,907 a 0,948. Uganda: de 0,888 a 0,931. Filipinas: de 0,905 a 0,915. Media: de 0,905 a 0,939">
+  </picture>
+</p>
 
 > Proyecto académico grupal de la UNMSM. El prototipo carece de validación clínica para diagnosticar pacientes o tomar decisiones asistenciales. Utiliza únicamente ejemplos ficticios en el simulador.
 
+[Resultados](#resultados) · [Metodología](#datos-y-metodología) · [Aplicación](#la-aplicación) · [Mi contribución](#mi-contribución) · [Ejecución local](#ejecución-local) · [Informe final](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf)
+
+## En pocas palabras
+
+- **Problema.** El tamizaje selecciona a quién hacer una prueba confirmatoria. Un puntaje de radiografía ayuda, pero deja casos sin detectar y genera falsos positivos.
+- **Propuesta.** Una regresión logística combina el puntaje de radiografía **CAD4TB v7** con dos pruebas de sangre: **proteína C reactiva** y **Xpert TB Host Response**.
+- **Objetivo.** Medir cuánto aporta cada medición y si el resultado se mantiene en países que el modelo no vio al entrenar.
+- **Resultado.** Entre las mismas 1 388 personas, **10 casos más detectados y 107 falsos positivos menos** que con solo la radiografía, con la misma regla para fijar el umbral.
+- **Tecnologías.** Python · pandas · NumPy · scikit-learn 1.8 · Streamlit · Altair
+
 ## Resultados
 
-La regresión logística de tres entradas combina el puntaje **CAD4TB v7**, la **proteína C reactiva** y **Xpert TB Host Response**. Esta última prueba mide la respuesta del huésped en sangre. El resultado de esputo se utiliza exclusivamente como referencia.
+Comparación sobre los mismos 1 388 registros, 274 de ellos positivos según Xpert Ultra en esputo. Las dos últimas filas suman una prueba de sangre a la fila anterior.
+
+| Entradas | ROC-AUC media | Casos detectados | Falsos positivos | Sensibilidad | Especificidad |
+|---|---:|---:|---:|---:|---:|
+| Edad, sexo, VIH y diabetes medida | 0,654 | 235 | 818 | 85,8 % | 26,6 % |
+| Radiografía (CAD4TB v7) | 0,905 | 235 | 283 | 85,8 % | 74,6 % |
+| + proteína C reactiva | 0,918 | 240 | 252 | 87,6 % | 77,4 % |
+| **+ Host Response** | **0,939** | **245** | **176** | **89,4 %** | **84,2 %** |
+
+Cada país pesa lo mismo en la ROC-AUC media. Los demás valores reúnen las predicciones de las cinco rondas. El resultado de esputo se utiliza exclusivamente como referencia.
+
+**Cómo se fijó el umbral.** Cada variante tiene el suyo en cada ronda: el mayor que alcanza al menos 90 % de sensibilidad en los cuatro países de entrenamiento. El país evaluado no interviene en esa elección.
+
+**La mejora no fue igual en todos los países.** La ROC-AUC subió en los cinco, pero los casos detectados aumentaron en Uganda (de 61 a 75 de 90), se mantuvieron en India y Sudáfrica, y bajaron en Vietnam (de 92 a 89 de 93) y Filipinas (de 17 a 16 de 22).
+
+<details>
+<summary><b>Más métricas y segunda referencia</b></summary>
 
 | Referencia | Registros | Positivos | ROC-AUC media por país | Sensibilidad agregada | Especificidad agregada |
 |---|---:|---:|---:|---:|---:|
 | Xpert Ultra en esputo | 1 388 | 274 | **0,939** | **89,4 %** | **84,2 %** |
 | Xpert Ultra o cultivo | 1 392 | 303 | 0,928 | 89,1 % | 79,7 % |
 
-Cada país pesa lo mismo en la ROC-AUC media. Al reunir las predicciones de las cinco rondas para Xpert Ultra, la **ROC-AUC agregada fue 0,934** y la **exactitud fue 85,2 %**. El modelo identificó 245 de 274 positivos y 938 de 1 114 negativos, con 29 falsos negativos y 176 falsos positivos.
+Al reunir las predicciones de las cinco rondas para Xpert Ultra, la **ROC-AUC agregada fue 0,934** y la **exactitud fue 85,2 %**. El modelo identificó 245 de 274 positivos y 938 de 1 114 negativos, con 29 falsos negativos y 176 falsos positivos.
 
-### Aporte de cada conjunto de variables
-
-Comparación sobre los mismos 1 388 registros con Xpert Ultra interpretable.
-
-| Entradas | ROC-AUC media por país | Sensibilidad agregada | Especificidad agregada |
-|---|---:|---:|---:|
-| Edad, sexo, VIH y diabetes medida | 0,654 | 85,8 % | 26,6 % |
-| CAD4TB v7 | 0,905 | 85,8 % | 74,6 % |
-| CAD4TB + proteína C reactiva | 0,918 | 87,6 % | 77,4 % |
-| CAD4TB + proteína C reactiva + Host Response | 0,939 | 89,4 % | 84,2 % |
-
-**Límite de generalización.** La sensibilidad de la variante completa varió del 72,7 % en Filipinas al 95,7 % en Sudáfrica y Vietnam. Reservar países permite estudiar diferencias geográficas dentro de R2D2 TB. Queda pendiente evaluar el modelo en un estudio independiente.
+</details>
 
 [Resultados por país y matrices en JSON](03_Evidencias/Exploracion_Clinica/heidata.json) · [Protocolo](03_Evidencias/Exploracion_Clinica/protocolo-heidata.md) · [Análisis técnico](02_Documentacion/Investigacion/evaluacion-r2d2-tb.md)
 
 ## Datos y metodología
+
+```mermaid
+flowchart LR
+    A[R2D2 TB<br>5 países] --> C[Entrenar<br>con 4 países]
+    C --> D[Evaluar<br>en el quinto]
+    D -->|5 rondas| C
+    D --> E[Métricas y<br>aplicación]
+    classDef nodo fill:#14213d,stroke:#5fd9ca,color:#ffffff,stroke-width:2px
+    class A,C,D,E nodo
+```
 
 Crowder et al. publicaron datos de 1 392 participantes de India, Filipinas, Sudáfrica, Uganda y Vietnam en [heiDATA, CC BY 4.0](https://doi.org/10.11588/data/KGVQ4T). Cuatro registros carecen de resultado interpretable para la referencia primaria. [Artículo original](https://doi.org/10.1093/cid/ciae549)
 
@@ -45,20 +71,38 @@ Crowder et al. publicaron datos de 1 392 participantes de India, Filipinas, Sud�
 3. **Validación geográfica.** En cada ronda, el ajuste de las transformaciones, el modelo y el umbral se hizo con cuatro países. El umbral buscó al menos 90 % de sensibilidad en entrenamiento. El quinto país quedó reservado para evaluar el desempeño.
 4. **Visualización e inferencia.** Streamlit y Altair presentan métricas y curvas guardadas. El simulador carga modelos congelados con Joblib y compara las clases de dos y tres entradas para la ronda elegida. El país selecciona la ronda y queda fuera de los predictores.
 
-## Galería
+## La aplicación
 
-| Exploración por país | Comparación de variantes |
+La aplicación presenta los datos, la comparación de variantes, los errores por país y un simulador con ejemplos ficticios.
+
+[![Panel de inicio con indicadores de la validación geográfica](03_Evidencias/Capturas/inicio.png)](03_Evidencias/Capturas/inicio.png)
+
+| Comparación de variantes | Curvas ROC y precisión-sensibilidad |
 |---|---|
-| ![Distribución de resultados de Xpert Ultra](03_Evidencias/Capturas/datos.png) | ![Indicadores de las cuatro variantes](03_Evidencias/Capturas/comparacion.png) |
-| **Matriz de confusión** | **Curvas ROC y precisión-sensibilidad** |
-| ![Errores de clasificación](03_Evidencias/Capturas/matriz.png) | ![Curvas agregadas de las cinco rondas](03_Evidencias/Capturas/curvas.png) |
+| ![Indicadores de las cuatro variantes](03_Evidencias/Capturas/comparacion.png) | ![Curvas agregadas de las cinco rondas](03_Evidencias/Capturas/curvas.png) |
 
 <details>
-<summary>Ver la simulación académica con el ejemplo ficticio del formulario</summary>
+<summary><b>Ver exploración por país, matriz de confusión y simulador</b></summary>
+
+| Exploración por país | Matriz de confusión |
+|---|---|
+| ![Distribución de resultados de Xpert Ultra](03_Evidencias/Capturas/datos.png) | ![Errores de clasificación](03_Evidencias/Capturas/matriz.png) |
 
 ![Comparación de clases estimadas con dos y tres mediciones](03_Evidencias/Capturas/simulacion.png)
 
 </details>
+
+## Mi contribución
+
+**Miguel Sanchez Azaña.** Participé en la formulación de la propuesta y desarrollé la primera versión demostrativa del software, punto de partida del trabajo conjunto. También participé en la revisión de resultados y la exposición final.
+
+La versión publicada es resultado del trabajo de tres integrantes.
+
+## Limitaciones
+
+- **Sensibilidad desigual.** Varió del 72,7 % en Filipinas al 95,7 % en Sudáfrica y Vietnam.
+- **Un solo estudio.** Reservar países mide diferencias geográficas dentro de R2D2 TB. Falta evaluar el modelo en un estudio independiente.
+- **Sin uso clínico.** Los resultados no permiten diagnosticar pacientes.
 
 ## Ejecución local
 
@@ -123,5 +167,7 @@ La [guía de experimentos anteriores](02_Documentacion/experimentos-anteriores.m
 ## Créditos
 
 **Miguel Angel Sanchez Azaña, Richard Alberto Carrasco Curi y Sebastian Alonso Flores**
+
+Docente: David Mauricio
 
 Curso de Inteligencia Artificial · Facultad de Ingeniería de Sistemas e Informática · Universidad Nacional Mayor de San Marcos, Lima, Perú.
