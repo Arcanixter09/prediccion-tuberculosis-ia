@@ -11,3 +11,6 @@
 03_Evidencias/Exploracion_Clinica/heidata.json text eol=crlf
 03_Evidencias/Validacion_Externa/resultados.json text eol=crlf
 03_Evidencias/Validacion_Externa/tablas.md text eol=crlf
+
+# Usar saltos de línea de Windows en el lanzador.
+01_Software/Abrir_Tuberculosis.bat text eol=crlf
