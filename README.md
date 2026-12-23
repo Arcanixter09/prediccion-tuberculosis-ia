@@ -54,15 +54,12 @@ Al reunir las predicciones de las cinco rondas para Xpert Ultra, la **ROC-AUC ag
 
 ## Datos y metodología
 
-```mermaid
-flowchart LR
-    A[R2D2 TB<br>5 países] --> C[Entrenar<br>con 4 países]
-    C --> D[Evaluar<br>en el quinto]
-    D -->|5 rondas| C
-    D --> E[Métricas y<br>aplicación]
-    classDef nodo fill:#14213d,stroke:#5fd9ca,color:#ffffff,stroke-width:2px
-    class A,C,D,E nodo
-```
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="03_Evidencias/Graficos/metodologia-movil.svg">
+    <img src="03_Evidencias/Graficos/metodologia.svg" width="100%" alt="Validación por país. Los datos de R2D2 TB, con cinco países, se usan para entrenar con cuatro y evaluar en el quinto. El proceso se repite en cinco rondas, con un país distinto en cada una, y produce las métricas y la aplicación">
+  </picture>
+</p>
 
 Crowder et al. publicaron datos de 1 392 participantes de India, Filipinas, Sudáfrica, Uganda y Vietnam en [heiDATA, CC BY 4.0](https://doi.org/10.11588/data/KGVQ4T). Cuatro registros carecen de resultado interpretable para la referencia primaria. [Artículo original](https://doi.org/10.1093/cid/ciae549)
 
@@ -106,7 +103,11 @@ La versión publicada es resultado del trabajo de tres integrantes.
 
 ## Ejecución local
 
-Necesitas [Git](https://git-scm.com/downloads) y [Python](https://www.python.org/downloads/) de 64 bits. Las versiones comprobadas son 3.11 a 3.14, en Linux. La aplicación usa las evidencias y los modelos incluidos. No hace falta descargar registros individuales ni entrenar modelos.
+**Requisitos:** [Git](https://git-scm.com/downloads) y [Python](https://www.python.org/downloads/) de 64 bits, versiones 3.11 a 3.14. Se recomienda Python 3.13. Las pruebas se ejecutaron en Linux con esas cuatro versiones. La compatibilidad con versiones posteriores todavía no ha sido verificada.
+
+> En Windows, las versiones fijadas de pandas, NumPy, SciPy y scikit-learn no ofrecen paquetes precompilados para Python 3.15.
+
+La aplicación usa las evidencias y los modelos incluidos. No hace falta descargar registros individuales ni entrenar modelos.
 
 ### Windows
 
