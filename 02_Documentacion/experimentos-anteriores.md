@@ -1,8 +1,10 @@
 # Experimentos anteriores · Kharitode y STOMP-TB
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](Investigacion/evaluacion-r2d2-tb.md).
+
 Estos procedimientos corresponden a V1. Para ejecutar R2D2 TB, consulta el [README](../README.md). Usa un entorno separado para V1.
 
-[Experimento con nueve predictores](Investigacion/experimento-predictores-kharitode.md) · [Artefacto histórico](Laboratorios/artefacto-streamlit.md)
+[Experimento con nueve predictores](Investigacion/experimento-predictores-kharitode.md)
 
 ## Preparación del entorno de análisis en Windows
 
