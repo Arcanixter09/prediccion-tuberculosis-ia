@@ -1,217 +1,94 @@
-# Clasificación de registros clínicos relacionados con tuberculosis
+# Tamizaje de tuberculosis pulmonar con aprendizaje automático
 
-Trabajo grupal del curso de Inteligencia Artificial de la Universidad Nacional Mayor de San Marcos (UNMSM).
+![Python](https://img.shields.io/badge/Python-3.13-315C7B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8-087F78) ![Streamlit](https://img.shields.io/badge/Streamlit-Altair-315C7B)
 
-El prototipo académico estudia cómo dos modelos clasifican el resultado Xpert a partir de tres predictores disponibles antes del resultado microbiológico. La aplicación Streamlit V2 tiene cuatro secciones y utiliza los clasificadores congelados de V1 con fines educativos.
+¿Cuánto mejora la clasificación al añadir dos mediciones sanguíneas a un puntaje radiográfico? En cinco países del estudio **R2D2 TB**, la ROC-AUC media pasó de **0,905 a 0,939** al incorporar ambas mediciones. El equipo evaluó cada país con datos de entrenamiento de los otros cuatro.
 
-El proyecto también incluye un experimento de investigación con la cohorte multinacional R2D2 TB, que compara un puntaje de radiografía y dos mediciones sanguíneas mediante validación por país.
+[Informe final](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf) · [Resultados](#resultados) · [Galería](#galería) · [Ejecución local](#ejecución-local)
 
-El uso de la aplicación es exclusivamente académico.
+![Panel de inicio con indicadores de la validación geográfica](03_Evidencias/Capturas/inicio.png)
 
-## Informe final
+> Proyecto académico grupal de la UNMSM. El prototipo carece de validación clínica para diagnosticar pacientes o tomar decisiones asistenciales. Utiliza únicamente ejemplos ficticios en el simulador.
 
-- [Visualizar el informe final en PDF](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf)
-- [Descargar el informe final en Word](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.docx)
+## Resultados
 
-## Organización del proyecto
+La regresión logística de tres entradas combina el puntaje **CAD4TB v7**, la **proteína C reactiva** y **Xpert TB Host Response**. Esta última prueba mide la respuesta del huésped en sangre. El resultado de esputo se utiliza exclusivamente como referencia.
 
-| Directorio | Contenido |
-| --- | --- |
-| `01_Software/` | Aplicación, scripts de análisis y archivos de dependencias. |
-| `01_Software/datos/originales/` | Ubicación local para los ZIP originales de Johns Hopkins. Los datos originales se excluyen del repositorio. |
-| `01_Software/tb_app/` | Vistas, gráficos, servicios y funciones de inferencia. |
-| `01_Software/modelos/evaluacion_interna/` | Pipelines V1 ajustados y guardados con Joblib. |
-| `01_Software/modelos/r2d2/` | Artefactos y manifiesto del componente R2D2 TB. |
-| `02_Documentacion/Investigacion/` | Informe final, metodología y documentación de los experimentos. |
-| `02_Documentacion/Laboratorios/` | Laboratorios del curso y documentación técnica de la aplicación. |
-| `03_Evidencias/EDA/` | Informes JSON agregados por estudio. |
-| `03_Evidencias/Armonizacion/` | Conciliación, resumen agregado y diccionario de variables candidatas. |
-| `03_Evidencias/Evaluacion_Interna/` | Métricas, tablas y figuras de Kharitode. |
-| `03_Evidencias/Validacion_Externa/` | Resultados agregados de la evaluación preespecificada de V1 en STOMP-TB. |
+| Referencia | Registros | Positivos | ROC-AUC media por país | Sensibilidad agregada | Especificidad agregada |
+|---|---:|---:|---:|---:|---:|
+| Xpert Ultra en esputo | 1 388 | 274 | **0,939** | **89,4 %** | **84,2 %** |
+| Xpert Ultra o cultivo | 1 392 | 303 | 0,928 | 89,1 % | 79,7 % |
 
-## Aplicación Streamlit en Windows
+Cada país pesa lo mismo en la ROC-AUC media. Al reunir las predicciones de las cinco rondas para Xpert Ultra, la **ROC-AUC agregada fue 0,934** y la **exactitud fue 85,2 %**. El modelo identificó 245 de 274 positivos y 938 de 1 114 negativos, con 29 falsos negativos y 176 falsos positivos.
 
-### Requisitos
+### Aporte de cada conjunto de variables
 
-- Python 3.14 de 64 bits. La aplicación se abrió en la computadora local con Python 3.14.6.
-- PowerShell.
-- Conexión a Internet para descargar el proyecto e instalar las dependencias.
+Comparación sobre los mismos 1 388 registros con Xpert Ultra interpretable.
 
-### Descargar el proyecto
+| Entradas | ROC-AUC media por país | Sensibilidad agregada | Especificidad agregada |
+|---|---:|---:|---:|
+| Edad, sexo, VIH y diabetes medida | 0,654 | 85,8 % | 26,6 % |
+| CAD4TB v7 | 0,905 | 85,8 % | 74,6 % |
+| CAD4TB + proteína C reactiva | 0,918 | 87,6 % | 77,4 % |
+| CAD4TB + proteína C reactiva + Host Response | 0,939 | 89,4 % | 84,2 % |
 
-En GitHub, selecciona **Code → Download ZIP** y extrae el archivo.
+**Límite de generalización.** La sensibilidad de la variante completa varió del 72,7 % en Filipinas al 95,7 % en Sudáfrica y Vietnam. Reservar países permite estudiar diferencias geográficas dentro de R2D2 TB. Queda pendiente evaluar el modelo en un estudio independiente.
 
-También puedes clonarlo si tienes Git instalado.
+[Resultados por país y matrices en JSON](03_Evidencias/Exploracion_Clinica/heidata.json) · [Protocolo](03_Evidencias/Exploracion_Clinica/protocolo-heidata.md) · [Análisis técnico](02_Documentacion/Investigacion/evaluacion-r2d2-tb.md)
+
+## Datos y metodología
+
+Crowder et al. publicaron datos de 1 392 participantes de India, Filipinas, Sudáfrica, Uganda y Vietnam en [heiDATA, CC BY 4.0](https://doi.org/10.11588/data/KGVQ4T). Cuatro registros carecen de resultado interpretable para la referencia primaria. [Artículo original](https://doi.org/10.1093/cid/ciae549)
+
+1. **Preparación con pandas y NumPy.** Se verificaron dominios y valores finitos, se codificó el VIH faltante como desconocido y se aplicó `log1p` a la proteína C reactiva.
+2. **Modelado con scikit-learn.** Se estandarizaron variables numéricas y se codificaron las categóricas con OneHotEncoder. Las variantes multivariables usan regresión logística. La comparación con CAD4TB solo usa directamente el puntaje publicado, sin procesar imágenes.
+3. **Validación geográfica.** En cada ronda, el ajuste de las transformaciones, el modelo y el umbral se hizo con cuatro países. El umbral buscó al menos 90 % de sensibilidad en entrenamiento. El quinto país quedó reservado para evaluar el desempeño.
+4. **Visualización e inferencia.** Streamlit y Altair presentan métricas y curvas guardadas. El simulador carga modelos congelados con Joblib y compara las clases de dos y tres entradas para la ronda elegida. El país selecciona la ronda y queda fuera de los predictores.
+
+## Galería
+
+| Exploración por país | Comparación de variantes |
+|---|---|
+| ![Distribución de resultados de Xpert Ultra](03_Evidencias/Capturas/datos.png) | ![Indicadores de las cuatro variantes](03_Evidencias/Capturas/comparacion.png) |
+| **Matriz de confusión** | **Curvas ROC y precisión-sensibilidad** |
+| ![Errores de clasificación](03_Evidencias/Capturas/matriz.png) | ![Curvas agregadas de las cinco rondas](03_Evidencias/Capturas/curvas.png) |
+
+<details>
+<summary>Ver la simulación académica con el ejemplo ficticio del formulario</summary>
+
+![Comparación de clases estimadas con dos y tres mediciones](03_Evidencias/Capturas/simulacion.png)
+
+</details>
+
+## Ejecución local
+
+Desde la raíz del clon, en PowerShell con Python 3.13 de 64 bits. La aplicación utiliza las evidencias y los modelos incluidos. Puedes ejecutarla sin descargar registros individuales ni entrenar modelos.
 
 ```powershell
-git clone https://github.com/Arcanixter09/prediccion-tuberculosis-ia.git
-```
-
-Abre una terminal en la carpeta principal del proyecto, donde se encuentra este `README.md`.
-
-### Configuración inicial
-
-Ejecuta los siguientes comandos uno por uno.
-
-```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r .\01_Software\requirements-app.txt
 Set-Location .\01_Software
-py -3.14 -m venv .venv-local
-.\.venv-local\Scripts\python.exe -m pip install -r requirements-app.txt
+..\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502 --server.headless true
 ```
 
-El entorno de la aplicación fija las versiones de Streamlit, Altair, pandas, NumPy y las dependencias de los pipelines Joblib, incluido scikit-learn 1.8.0.
-
-El entorno virtual se crea en cada computadora a partir del archivo de dependencias.
-
-### Iniciar la aplicación
-
-Desde `01_Software`, ejecuta lo siguiente.
+Abre [localhost en el puerto 8502](http://127.0.0.1:8502). Para detener el servidor pulsa `Ctrl+C`. Desde `01_Software`, ejecuta las pruebas con el mismo entorno.
 
 ```powershell
-.\.venv-local\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502
+..\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Abre esta dirección en el navegador.
+## Código y documentación
 
-[http://127.0.0.1:8502](http://127.0.0.1:8502)
+| Carpeta | Contenido |
+|---|---|
+| [01_Software](01_Software/) | [Evaluación por país](01_Software/evaluar_cohorte_heidata.py), [aplicación](01_Software/app.py), [vistas y servicios](01_Software/tb_app/), [modelos y curvas](01_Software/modelos/r2d2/) y pruebas. |
+| [02_Documentacion](02_Documentacion/) | [Informe en PDF](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf), [original en Word](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.docx), laboratorios y guía de exposición. |
+| [03_Evidencias](03_Evidencias/) | Análisis exploratorio, armonización, resultados agregados, figuras y [capturas](03_Evidencias/Capturas/). |
 
-Mantén abierta la terminal mientras utilizas la aplicación. Para detener el servidor, pulsa `Ctrl + C`.
+La [guía de experimentos anteriores](02_Documentacion/experimentos-anteriores.md) conserva las instrucciones para Kharitode y STOMP-TB. Esas cohortes corresponden a otros predictores y modelos. Sus métricas se documentan por separado.
 
-### Abrirla en las siguientes ocasiones
+## Créditos
 
-Después de completar la configuración inicial, abre la carpeta `01_Software` en el Explorador de archivos y haz doble clic en `Abrir_Tuberculosis.bat`.
+**Miguel Angel Sanchez Azaña, Richard Alberto Carrasco Curi y Sebastian Alonso Flores**
 
-El archivo utiliza el entorno `.venv-local` e inicia la aplicación en el puerto 8502. Si el navegador no abre la pestaña, entra en la dirección local indicada anteriormente.
-
-Si el servidor ya está activo, reutiliza su pestaña.
-
-### Comprobar la aplicación con las pruebas disponibles
-
-Desde `01_Software`, ejecuta lo siguiente.
-
-```powershell
-.\.venv-local\Scripts\python.exe -m unittest discover -s tests -v
-```
-
-### Reparar dependencias si aparece un error de instalación
-
-Si una dependencia presenta errores de importación, detén el servidor con `Ctrl + C` y reinstala los paquetes desde `01_Software`.
-
-```powershell
-.\.venv-local\Scripts\python.exe -m pip install --force-reinstall --no-cache-dir -r requirements-app.txt
-```
-
-Después vuelve a ejecutar el comando de inicio de la aplicación.
-
-## Secciones de la aplicación
-
-| Sección | Contenido |
-| --- | --- |
-| Inicio | Objetivo, flujo del proyecto y hallazgos de los dos modelos. |
-| Datos | Procedencia, composición de las muestras y predictores. Permite alternar entre el extracto original y la selección candidata. |
-| Modelos y evaluación | Comparación de los dos modelos, matrices, curvas originales y explicación según la cohorte activa. |
-| Simulación académica | Comparación de la clase Xpert asignada por los dos pipelines V1 al mismo ejemplo, con umbral de 0,50. |
-
-La aplicación lee las evidencias agregadas de `03_Evidencias`. La documentación técnica describe el esquema del formulario, la carga de los modelos y las funciones implementadas.
-
-[Consultar la arquitectura y el alcance](02_Documentacion/Laboratorios/artefacto-streamlit.md)
-
-## Experimentos adicionales
-
-En **Modelos y evaluación → Kharitode → Experimento con más predictores** se muestra la comparación de la logística V1 con una candidata de nueve predictores en la prueba interna reservada.
-
-El experimento tiene scripts, evidencia y un pipeline propios.
-
-[Consultar la metodología, los resultados y la reproducción del experimento](02_Documentacion/Investigacion/experimento-predictores-kharitode.md)
-
-El experimento de investigación en la cohorte multinacional R2D2 TB compara la señal de un puntaje de radiografía y dos mediciones sanguíneas mediante validación por país.
-
-[Consultar los datos, el protocolo y los resultados de R2D2 TB](02_Documentacion/Investigacion/evaluacion-r2d2-tb.md)
-
-## Preparación del entorno de análisis en Windows
-
-Los siguientes procedimientos corresponden al análisis de datos y la reproducción de los experimentos.
-
-Desde la carpeta principal del proyecto, con Python 3.14 disponible en el lanzador de Windows, ejecuta lo siguiente.
-
-```powershell
-py -3.14 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r .\01_Software\requirements.txt
-```
-
-Los comandos de las siguientes secciones se ejecutan desde esa carpeta principal.
-
-## Inventario y análisis exploratorio de datos
-
-1. Descarga individualmente `Kharitodestudy.zip` y `STOMPstudy.zip` desde la sección **Files** de la ficha del repositorio de Johns Hopkins.
-2. Guarda ambos archivos con sus nombres originales en `01_Software/datos/originales/`.
-
-[Acceder al Johns Hopkins Research Data Repository](https://archive.data.jhu.edu/dataset.xhtml?persistentId=doi%3A10.7281%2FT1%2FW2AG3A)
-
-Consulta las condiciones de acceso y uso de los datos en su fuente.
-
-Ejecuta el inventario para verificar los MD5 publicados y listar los archivos internos sin extraerlos. El script devuelve código `1` si algún paquete falta o falla la verificación.
-
-```powershell
-.\.venv\Scripts\python.exe .\01_Software\eda.py inventario
-```
-
-Ejecuta el análisis exploratorio de los dos CSV verificados.
-
-```powershell
-.\.venv\Scripts\python.exe .\01_Software\eda_estudios.py
-```
-
-Se generan `kharitode.json` y `stomp-tb.json` en `03_Evidencias/EDA/`. La opción `--salida` admite una carpeta alternativa.
-
-Para consultar las opciones del perfil genérico, ejecuta lo siguiente.
-
-```powershell
-.\.venv\Scripts\python.exe .\01_Software\eda.py analizar --help
-```
-
-El script de ambos estudios aplica las reglas de Xpert, ausencias y dominios descritas en la documentación.
-
-[Consultar la ficha del conjunto de datos y el análisis exploratorio](02_Documentacion/Investigacion/dataset-y-eda.md)
-
-## Selección y armonización de cohortes
-
-Genera el diccionario y las evidencias agregadas en `03_Evidencias/Armonizacion/`.
-
-```powershell
-.\.venv\Scripts\python.exe .\01_Software\armonizar.py
-```
-
-Usa `--salida` para indicar otra carpeta.
-
-[Consultar la metodología de selección y armonización](02_Documentacion/Investigacion/seleccion-y-armonizacion.md)
-
-## Evaluación interna de Kharitode
-
-Los pipelines y resultados de esta evaluación constituyen la **V1 de los modelos**. La revisión de predictores documenta las condiciones para una futura revisión metodológica.
-
-- [Consultar la revisión de predictores](02_Documentacion/Investigacion/revision-predictores-clinicos.md)
-- [Consultar los SHA-256 de los artefactos V1](03_Evidencias/Revision_Clinica/fuentes-e-integridad.json)
-
-Para reproducir V1, utiliza una carpeta de salida separada.
-
-```powershell
-$replicaV1 = Join-Path $env:TEMP ('kharitode-v1-' + [guid]::NewGuid().ToString('N'))
-.\.venv\Scripts\python.exe .\01_Software\entrenar_kharitode.py --evidencias (Join-Path $replicaV1 'evidencias') --modelos (Join-Path $replicaV1 'modelos')
-```
-
-El comando genera los dos pipelines Joblib y las evidencias agregadas.
-
-[Consultar la partición, los predictores utilizados y las métricas](02_Documentacion/Investigacion/evaluacion-interna.md)
-
-## Validación externa de V1
-
-La evaluación de STOMP-TB quedó registrada en las evidencias del proyecto.
-
-[Consultar el protocolo, la comparación con Kharitode y las comprobaciones de integridad](02_Documentacion/Investigacion/validacion-externa.md)
-
-Para verificar los insumos sin volver a puntuar la cohorte, ejecuta lo siguiente con el entorno de V1 preparado.
-
-```powershell
-.\.venv\Scripts\python.exe .\01_Software\validar_stomp.py --solo-verificar
-```
+Curso de Inteligencia Artificial · Facultad de Ingeniería de Sistemas e Informática · Universidad Nacional Mayor de San Marcos, Lima, Perú.

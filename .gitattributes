@@ -1,0 +1,6 @@
+# Conservar las huellas SHA-256 de las fuentes V1 en Windows.
+01_Software/armonizar.py text eol=lf
+01_Software/eda.py text eol=lf
+01_Software/eda_estudios.py text eol=lf
+01_Software/entrenar_kharitode.py text eol=lf
+01_Software/requirements.txt text eol=lf
