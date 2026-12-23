@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="218" viewBox="0 0 846 218" font-family="Archivo, Arial, sans-serif" role="img" aria-label="Validación por país. Los datos de R2D2 TB, con cinco países, se usan para entrenar con cuatro y evaluar en el quinto. El proceso se repite en cinco rondas, con un país distinto en cada una, y produce las métricas y la aplicación">
+  <!-- Fuente editable de metodologia.svg. Tipografía: Archivo. Para publicar, convierte el texto en trazos y guarda sin el sufijo -editable. -->
+  <title>Validación por país. Los datos de R2D2 TB, con cinco países, se usan para entrenar con cuatro y evaluar en el quinto. El proceso se repite en cinco rondas, con un país distinto en cada una, y produce las métricas y la aplicación</title>
+  <rect width="846" height="218" rx="10" fill="#14213d"/>
+  <text x="28" y="38" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Validación por país</text>
+  <rect x="28" y="62" width="150" height="76" rx="8" fill="#1a2a4c" stroke="#5fd9ca" stroke-width="2"/>
+  <text x="103" y="94.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">R2D2 TB</text>
+  <text x="103" y="117.7" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">5 países</text>
+  <rect x="238" y="62" width="150" height="76" rx="8" fill="#1a2a4c" stroke="#5fd9ca" stroke-width="2"/>
+  <text x="313" y="94.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Entrenar</text>
+  <text x="313" y="117.7" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">con 4 países</text>
+  <rect x="448" y="62" width="150" height="76" rx="8" fill="#1a2a4c" stroke="#5fd9ca" stroke-width="2"/>
+  <text x="523" y="94.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Evaluar</text>
+  <text x="523" y="117.7" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">en el quinto</text>
+  <rect x="668" y="62" width="150" height="76" rx="8" fill="#1a2a4c" stroke="#5fd9ca" stroke-width="2"/>
+  <text x="743" y="94.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Métricas</text>
+  <text x="743" y="117.7" font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">y aplicación</text>
+  <path d="M178 100H229" fill="none" stroke="#b4c2dd" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M237 100l-10 -6v12z" fill="#b4c2dd"/>
+  <path d="M388 100H439" fill="none" stroke="#b4c2dd" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M447 100l-10 -6v12z" fill="#b4c2dd"/>
+  <path d="M598 100H659" fill="none" stroke="#b4c2dd" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M667 100l-10 -6v12z" fill="#b4c2dd"/>
+  <path d="M523 138V166Q523 174 515 174H321Q313 174 313 166V149" fill="none" stroke="#b4c2dd" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M313 140l-6 10h12z" fill="#b4c2dd"/>
+  <text x="418" y="198" font-size="15.5" font-weight="500" fill="#5fd9ca" text-anchor="middle">5 rondas, un país distinto en cada una</text>
+</svg>
