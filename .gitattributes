@@ -4,3 +4,10 @@
 01_Software/eda_estudios.py text eol=lf
 01_Software/entrenar_kharitode.py text eol=lf
 01_Software/requirements.txt text eol=lf
+
+# Conservar las huellas SHA-256 de las evidencias generadas en Windows.
+03_Evidencias/Evaluacion_Interna/resultados.json text eol=crlf
+03_Evidencias/Evaluacion_Interna/tablas.md text eol=crlf
+03_Evidencias/Exploracion_Clinica/heidata.json text eol=crlf
+03_Evidencias/Validacion_Externa/resultados.json text eol=crlf
+03_Evidencias/Validacion_Externa/tablas.md text eol=crlf
