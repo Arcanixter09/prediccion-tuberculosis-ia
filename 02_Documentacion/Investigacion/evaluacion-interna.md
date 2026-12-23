@@ -1,5 +1,7 @@
 # Evaluación interna de los primeros modelos en Kharitode
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](evaluacion-r2d2-tb.md).
+
 ## Cohorte y predictores
 
 Se usaron los 1405 registros de la selección provisional de Kharitode, con 701 Xpert positivos y 704 negativos. La cohorte conserva 18 negativos adicionales respecto a los 1387 registros analizados en la publicación. El desenlace es `xpert_status_fac`, recodificado como `1` positivo y `0` negativo con la transformación de la etapa anterior. El archivo procede de Limpopo, Sudáfrica (julio de 2016 a enero de 2018). El paquete publicado el 12 de noviembre de 2020 fue verificado por MD5. [Selección y armonización](seleccion-y-armonizacion.md) · [Depósito original](https://archive.data.jhu.edu/file.xhtml?persistentId=doi%3A10.7281%2FT1%2FW2AG3A%2FMDHINH&version=1.1) · [Baik et al. (2020)](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003420)

@@ -1,5 +1,7 @@
 # Resultado de Xpert MTB/RIF con predictores clínicos adicionales
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](evaluacion-r2d2-tb.md).
+
 **Decisión.** Conservar Kharitode para el desarrollo y la candidata congelada de nueve predictores para investigación. La mejora se observó en la prueba interna reservada y en la evaluación retrospectiva de STOMP-TB con aproximaciones de armonización. La segunda aporta evidencia de transferencia y sigue pendiente demostrar comparabilidad y disponibilidad de las entradas para uso antes de conocer Xpert. [Evidencia de la prueba interna](../../03_Evidencias/Exploracion_Clinica/prueba_interna/resultados.json) · [Evidencia externa](../../03_Evidencias/Exploracion_Clinica/stomp-retrospectivo.json)
 
 ## Qué se probó

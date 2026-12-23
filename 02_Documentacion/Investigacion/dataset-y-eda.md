@@ -1,5 +1,7 @@
 ﻿# Dataset de tuberculosis y análisis exploratorio
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](evaluacion-r2d2-tb.md).
+
 La [auditoría de selección y armonización](seleccion-y-armonizacion.md) amplía el EDA con la conciliación de registros y la revisión del código R de los autores, incluida la relación de los campos `com_` con la fase COM de STOMP-TB.
 
 ## Fuente e integridad

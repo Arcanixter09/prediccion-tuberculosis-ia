@@ -1,5 +1,7 @@
 # Revisión de predictores clínicos para una posible V2
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](evaluacion-r2d2-tb.md).
+
 **Decisión.** Conservar V1 con grupo de edad, sexo registrado y diabetes declarada. La evidencia revisada no permite incorporar con suficiente respaldo ninguno de los seis predictores adicionales en una versión destinada a validarse en STOMP-TB. La decisión se basa en la comparabilidad de las preguntas y en cuándo se dispone del dato respecto al resultado de Xpert del episodio índice. Se conservaron los dos pipelines, sus configuraciones, métricas y figuras en las rutas de V1. [Informe V1](evaluacion-interna.md) · [Hashes y fuentes de la revisión](../../03_Evidencias/Revision_Clinica/fuentes-e-integridad.json)
 
 ## Fuentes y criterio de admisión

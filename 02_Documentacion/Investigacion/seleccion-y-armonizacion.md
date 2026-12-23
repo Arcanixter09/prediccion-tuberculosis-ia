@@ -1,5 +1,7 @@
 # Selección de cohortes y armonización clínica
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](evaluacion-r2d2-tb.md).
+
 ## Metodología comprobada
 
 - **Kharitode.** El artículo incluyó personas sintomáticas con consentimiento, atendidas en 28 establecimientos del brazo de detección pasiva de Limpopo entre julio de 2016 y enero de 2018. Describe edad superior a 15 años. Los casos tenían Xpert positivo en esputo y los controles eran una muestra de personas Xpert negativas seleccionadas por establecimiento y periodo. Se excluyeron resultados no interpretables y negativos tratados para el episodio índice. El script R accesible parte de `fddata` y usa `n_tbsymp > 0` en resúmenes. Eso respalda evaluar una condición de síntomas clásicos. La construcción previa de `fddata` y el filtro exacto que produjo las 1387 filas siguen sin verificarse. [Artículo y figura 1](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003420) · [Script R de Kharitode](https://github.com/ybaik10/clinicalriskscore/blob/master/kharitode_new_data_management%28add_crf_clinic%29.R)

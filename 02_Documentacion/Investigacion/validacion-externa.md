@@ -1,5 +1,7 @@
 # Validación externa retrospectiva de los modelos V1 en STOMP-TB
 
+> **Etapa experimental anterior.** Este documento corresponde a los experimentos con Kharitode y STOMP-TB. La versión vigente usa R2D2 TB y se describe en la [evaluación por país](evaluacion-r2d2-tb.md).
+
 ## Protocolo, compatibilidad y cohortes
 
 La regresión logística V1 fue la candidata principal preespecificada y el árbol de decisión V1 fue el comparador. Se cargaron los pipelines Joblib de Kharitode con sus transformaciones ya ajustadas y se conservó el umbral de 0,50. La regla asigna la clase positiva a puntuaciones mayores o iguales a 0,50. La comprobación previa validó los SHA-256 de V1, las versiones del entorno, el orden de las tres columnas de entrada, las clases `[0, 1]` y los hiperparámetros de cada estimador. [Protocolo y resultados internos V1](evaluacion-interna.md)
