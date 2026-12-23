@@ -62,27 +62,60 @@ Crowder et al. publicaron datos de 1 392 participantes de India, Filipinas, Sud�
 
 ## Ejecución local
 
-Desde la raíz del clon, en PowerShell con Python 3.13 de 64 bits. La aplicación utiliza las evidencias y los modelos incluidos. Puedes ejecutarla sin descargar registros individuales ni entrenar modelos.
+Necesitas [Git](https://git-scm.com/downloads) y [Python](https://www.python.org/downloads/) de 64 bits. Las versiones comprobadas son 3.11 a 3.14, en Linux. La aplicación usa las evidencias y los modelos incluidos. No hace falta descargar registros individuales ni entrenar modelos.
+
+### Windows
+
+En PowerShell:
 
 ```powershell
+git clone https://github.com/Arcanixter09/prediccion-tuberculosis-ia.git
+cd prediccion-tuberculosis-ia
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r .\01_Software\requirements-app.txt
-Set-Location .\01_Software
+cd 01_Software
 ..\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502 --server.headless true
 ```
 
-Abre [localhost en el puerto 8502](http://127.0.0.1:8502). Para detener el servidor pulsa `Ctrl+C`. Desde `01_Software`, ejecuta las pruebas con el mismo entorno.
+Con el entorno ya creado, también puedes abrir `01_Software\Abrir_Tuberculosis.bat` con doble clic. El lanzador busca primero `.venv` en la carpeta principal y después `01_Software\.venv-local`, el entorno de instalaciones anteriores.
+
+### Linux y macOS
+
+En una terminal:
+
+```bash
+git clone https://github.com/Arcanixter09/prediccion-tuberculosis-ia.git
+cd prediccion-tuberculosis-ia
+python3 -m venv .venv
+.venv/bin/python -m pip install -r 01_Software/requirements-app.txt
+cd 01_Software
+../.venv/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502 --server.headless true
+```
+
+En Debian y Ubuntu puede hacer falta instalar antes el paquete `python3-venv`.
+
+### Abrir y comprobar
+
+Abre [localhost en el puerto 8502](http://127.0.0.1:8502). Para detener el servidor pulsa `Ctrl+C`. Las 15 pruebas se ejecutan desde `01_Software` con el mismo entorno.
 
 ```powershell
+# Windows
 ..\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
+
+```bash
+# Linux y macOS
+../.venv/bin/python -m unittest discover -s tests -v
+```
+
+Las instrucciones de macOS no se han comprobado en un equipo real.
 
 ## Código y documentación
 
 | Carpeta | Contenido |
 |---|---|
 | [01_Software](01_Software/) | [Evaluación por país](01_Software/evaluar_cohorte_heidata.py), [aplicación](01_Software/app.py), [vistas y servicios](01_Software/tb_app/), [modelos y curvas](01_Software/modelos/r2d2/) y pruebas. |
-| [02_Documentacion](02_Documentacion/) | [Informe en PDF](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf), [original en Word](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.docx), laboratorios y guía de exposición. |
+| [02_Documentacion](02_Documentacion/) | [Informe en PDF](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.pdf), [original en Word](02_Documentacion/Investigacion/Informe_Final_Tuberculosis.docx), evaluación vigente y documentación de los experimentos anteriores. |
 | [03_Evidencias](03_Evidencias/) | Análisis exploratorio, armonización, resultados agregados, figuras y [capturas](03_Evidencias/Capturas/). |
 
 La [guía de experimentos anteriores](02_Documentacion/experimentos-anteriores.md) conserva las instrucciones para Kharitode y STOMP-TB. Esas cohortes corresponden a otros predictores y modelos. Sus métricas se documentan por separado.
